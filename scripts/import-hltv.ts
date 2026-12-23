@@ -14,6 +14,8 @@ const DEFAULT_DELAY_MS = 20_000;
 const ERROR_BACKOFF_MS = 90_000;
 const MAX_ATTEMPTS = 4;
 const PAGE_TIMEOUT_MS = 90_000;
+/** Pre-2026 pages render `.stats-row`; the redesign only has the summary box and role stats. */
+const STATS_READY_SELECTOR = ".stats-row, .player-summary-stat-box-data-wrapper";
 
 /** HLTV search term when our playerId / nick would miss. */
 const SEARCH_NAME_BY_PLAYER_ID: Readonly<Record<string, string>> = {
@@ -331,6 +333,7 @@ type RawStatsPage = {
 	rows: Record<string, string>;
 	cells: Record<string, string>;
 	ign: string | null;
+	mapCountText: string | null;
 	ratingText: string | null;
 	ratingLabel: string | null;
 	tRatingText: string | null;
@@ -350,6 +353,14 @@ function readStatsPage(): RawStatsPage {
 		const value = spans[1]?.textContent?.trim();
 		if (label && value) rows[label] = value;
 	}
+	for (const row of document.querySelectorAll(".role-stats-row.stats-side-combined")) {
+		const title = row.querySelector(".role-stats-title");
+		const label = (title?.querySelector(".gtSmartphone-only") ?? title)?.textContent
+			?.trim()
+			.toLowerCase();
+		const value = row.querySelector(".role-stats-data")?.textContent?.trim();
+		if (label && value && !(label in rows)) rows[label] = value;
+	}
 	const cells: Record<string, string> = {};
 	for (const cell of document.querySelectorAll(".player-summary-stat-box-data-wrapper")) {
 		const labelEl = cell.querySelector(".player-summary-stat-box-data-text");
@@ -363,6 +374,9 @@ function readStatsPage(): RawStatsPage {
 		cells,
 		ign:
 			document.querySelector(".player-summary-stat-box-left-nickname")?.textContent?.trim() ?? null,
+		mapCountText:
+			document.querySelector(".player-summary-stat-box-right-map-count")?.textContent?.trim() ??
+			null,
 		ratingText:
 			document.querySelector(".player-summary-stat-box-rating-data-text")?.textContent?.trim() ??
 			null,
@@ -389,7 +403,8 @@ function num(value: string | null | undefined): number | undefined {
 
 /**
  * The unofficial parser still looks for the `Rating 1.0` / `Rating 2.0` stat rows HLTV retired, so
- * rating, KAST and impact come from the summary box instead.
+ * rating, KAST, ADR, KPR and DPR come from the summary box instead. The redesigned page drops
+ * impact rating, rounds played, and the maps row; maps then come from the summary map count.
  */
 function toScrapedStats(raw: RawStatsPage): ScrapedStats {
 	return {
@@ -403,7 +418,7 @@ function toScrapedStats(raw: RawStatsPage): ScrapedStats {
 		kpr: num(raw.cells.kpr),
 		dpr: num(raw.cells.dpr),
 		impact: num(raw.rows["impact rating"]),
-		mapsPlayed: num(raw.rows["maps played"]),
+		mapsPlayed: num(raw.rows["maps played"]) ?? num(raw.mapCountText),
 		roundsPlayed: num(raw.rows["rounds played"]),
 		headshotPercent: num(raw.rows["headshot %"]),
 		kdRatio: num(raw.rows["k/d ratio"]),
@@ -534,7 +549,7 @@ async function fetchSeasonStats(
 		return undefined;
 	}
 	const url = statsUrl(identity, job.year, "");
-	const page = await scrapeStats(url, ".stats-row");
+	const page = await scrapeStats(url, STATS_READY_SELECTOR);
 	const scraped = toScrapedStats(await page.evaluate(readStatsPage));
 	if (scraped.rating === undefined && scraped.mapsPlayed === undefined) {
 		throw new Error(`empty stats page for ${job.player.playerId} ${job.year}`);
@@ -542,7 +557,7 @@ async function fetchSeasonStats(
 	if (WITH_INDIVIDUAL) {
 		const individualPage = await scrapeStats(
 			statsUrl(identity, job.year, "individual"),
-			".stats-row",
+			STATS_READY_SELECTOR,
 		);
 		const individual = toScrapedStats(await individualPage.evaluate(readStatsPage));
 		scraped.openingKills = individual.openingKills;

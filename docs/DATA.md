@@ -6,9 +6,9 @@ The game never talks to HLTV (or any other live stats API). Everything draftable
 
 | File | Contents |
 | --- | --- |
-| `src/data/json/majors.json` | 24 completed Valve Majors through IEM Cologne 2026 |
+| `src/data/json/majors.json` | 25 completed Valve Majors through PGL Singapore 2026 |
 | `src/data/json/orgs.json` | Organizations |
-| `src/data/json/org-years.json` | 511 played Major roster appearances plus two Legacy wildcards |
+| `src/data/json/org-years.json` | 543 played Major roster appearances plus two Legacy wildcards |
 | `src/data/json/player-seasons.json` | Player-org-seasons (`s1mple-2018-navi`, not a career), optional `photo` and `displayNick` |
 | `src/data/json/role-overrides.json` | Curated `primaryRole` / `roles` locks keyed by player-season id |
 | `src/data/json/coaches.json` | Coach cards for the sixth draft round |
@@ -21,7 +21,7 @@ The game never talks to HLTV (or any other live stats API). Everything draftable
 - **Accolades:** HLTV Top 20 Players of the Year lists (2013–2025; 2010–2011 for 1.6; no 2012 list) plus Major MVPs.
 - **Season stats:** HLTV player stats filtered to a calendar year, e.g. `https://www.hltv.org/stats/players?startDate=2018-01-01&endDate=2018-12-31`. Prefer the LAN / big-events filter when it exists.
 
-The complete roster corpus contains every team that actually played at the 24 Valve Majors completed from DreamHack Winter 2013 through IEM Cologne 2026. Replaced source cards are omitted during normalization rather than represented in game logic. Boston 2018 therefore has 23 played teams; 2018–2024 otherwise have 24, and the 2025–2026 fields have 32.
+The complete roster corpus contains every team that actually played at the 25 Valve Majors completed from DreamHack Winter 2013 through PGL Singapore 2026. Replaced source cards are omitted during normalization rather than represented in game logic. Boston 2018 therefore has 23 played teams; 2018–2024 otherwise have 24, and the 2025–2026 fields have 32.
 
 Org logos are committed image files under `public/logos/`, referenced by `org.logo`. Major event logos live under `public/logos/majors/`, referenced by `major.logo`. Player-year portraits live under `public/photos/players/{playerId}/{year}.{ext}`, referenced by optional `playerSeason.photo`. They are team, tournament, and photographer marks rather than CC BY-SA dataset text, so they are tracked separately from the roster corpus (see [`DATA-LICENSE.md`](../DATA-LICENSE.md)). An org, Major, or player-season without a file renders a generated initials crest.
 
@@ -29,7 +29,7 @@ Org logos are committed image files under `public/logos/`, referenced by `org.lo
 
 | Regime | When | Required fields |
 | --- | --- | --- |
-| `full` | CS:GO 2016+ and CS2 | `stats.rating` plus ADR, KAST, impact |
+| `full` | CS:GO 2016+ and CS2 | `stats.rating` plus ADR and KAST; impact when HLTV still published it |
 | `partial` | CS:GO 2013–2015 (Rating 1.0) | `stats.rating`, kpr, dpr |
 | `none` | 1.6 / Source, no usable rating | `curated.ovr`, `curated.attributes`, `curated.rationale` |
 | `fallback` | Major participant awaiting verified individual stats | Conservative placement OVR, provisional role, rationale |
@@ -38,13 +38,13 @@ Org logos are committed image files under `public/logos/`, referenced by `org.lo
 
 ## Roster import workflow
 
-`npm run import:majors -- --write` reads the 24-page manifest in `scripts/major-source-manifest.ts`, calls Liquipedia's supported MediaWiki API, and writes normalized static JSON. Raw responses are cached under ignored `.cache/major-import/`; `--offline` rebuilds exclusively from that cache.
+`npm run import:majors -- --write` reads the 25-page manifest in `scripts/major-source-manifest.ts`, calls Liquipedia's supported MediaWiki API, and writes normalized static JSON. Raw responses are cached under ignored `.cache/major-import/`; `--offline` rebuilds exclusively from that cache.
 
 1. Fetch raw page wikitext at no more than one request every two seconds.
 2. For modern dynamic prize tables, fetch rendered API output at no more than one `action=parse` request every 30 seconds.
-3. Parse the five players who actually played, coach, registered non-playing substitutes, and final placement. Prize-pool ties use the start of the range (3 for 3rd–4th). Replaced source cards and non-team placeholders are discarded before field-size validation.
-4. Preserve already verified player ratings and any curated or inferred roles. Generate an explicit `fallback` row for every remaining player-org-season, using TeamCard order only when that season has no role lock. Career ids keep Liquipedia `(X player)` disambiguators and split bare shared nicks by TeamCard flag (`adren` vs `adren_american`, `niko` vs `niko_danish`).
-5. Require 24 revision-pinned Majors and exactly 511 played roster appearances before writing.
+3. Parse the five players who actually played, coach, registered non-playing substitutes, and final placement. Prize-pool ties use the start of the range (3 for 3rd–4th); a played third-place match keeps separate 3 and 4. Replaced source cards and non-team placeholders are discarded before field-size validation.
+4. Preserve already verified player ratings and any curated or inferred roles. Generate an explicit `fallback` row for every remaining player-org-season, using TeamCard order only when that season has no role lock. Career ids keep Liquipedia `(X player)` disambiguators and split bare shared nicks by TeamCard flag (`adren` vs `adren_american`, `niko` vs `niko_danish`). A disambiguated title whose career is already committed under the short id (`Zeus (Ukrainian player)` → `zeus`) is mapped back by `PLAYER_ID_ALIASES` in `src/data/playerId.ts`; existing rows are matched by id, so a missing alias would fork the career into a fresh fallback. After a re-import, diff player-season ids against git before trusting the output.
+5. Require 25 revision-pinned Majors and exactly 543 played roster appearances before writing.
 6. Fill coach modifiers from each coach's best roster placement unless the existing row is hand-tuned (it does not match the placement formula). Champion 5, finalist 4, top eight 3, everyone else 2.
 7. Run `npm run validate-data`, `npm run calibrate`, and the full test suite.
 
@@ -55,12 +55,12 @@ This majors importer does not call HLTV. The shipped app never talks to HLTV eit
 `npm run import:hltv` walks CS:GO and CS2 player-org-seasons and caches year-filtered HLTV stats under ignored `.cache/hltv-import/`. The unofficial [HLTV Node parser](https://github.com/gigobyte/HLTV) is not used for identity or stats: its `getPlayer` parser dies on current profile HTML (`imageUrl.includes` when the bodyshot is missing), and `/stats/` sits behind a Cloudflare challenge.
 
 1. Resolve each nick from the search JSON (`/search?term=…`, including `forest` → `f0rest`). That payload already has id, IGN, real name, and flag. Do not fetch `/player/{id}`.
-2. Load calendar-year stats in headed Chrome (Patchright) so Cloudflare clearance cookies persist in `.cache/hltv-import/browser-profile`. Headless is detected and hangs; `--headless` is opt-in only.
+2. Load calendar-year stats in headed Chrome (Patchright) so Cloudflare clearance cookies persist in `.cache/hltv-import/browser-profile`. Headless is detected and hangs; `--headless` is opt-in only. Rating, KAST, ADR, KPR, and DPR come from the summary box. The late-2026 page redesign removed the old `.stats-row` list (impact rating, rounds played, maps played), so maps are read from the summary map count and newer rows carry no impact or `openingKpr`.
 3. Serialize every HTTP and browser navigation through one queue, defaulting to 20 seconds between calls (`--delay-ms`). Use `45000` or `60000` for a long unattended run.
 4. Prefer LAN (`--match-type lan`). `big-events`, `majors`, or `all` are opt-in.
 5. Cache identities under `.cache/hltv-import/identities/` and mapped year stats under `.cache/hltv-import/stats/`. Existing files are reused unless `--force`. Ctrl+C and rerun; finished players are skipped. `--limit` is the next N *unfinished* fallback players, not the first N names.
 6. Default scope is `fallback` rows only. Already verified seasons are left alone. `--include-verified` or `--verified-only` are opt-in comparison modes.
-7. `--apply` promotes cached rows that meet the bar (default `--min-maps 10`; 2013–2015 → `partial`; 2016+ needs ADR, KAST, and impact → `full`) into `src/data/json/player-seasons.json`. Roles, `roleProvenance`, and accolades stay. Thin, incomplete, or ign-mismatched rows stay fallback. `--offline --apply` writes from cache with no network.
+7. `--apply` promotes cached rows that meet the bar (default `--min-maps 10`; 2013–2015 → `partial`; 2016+ needs ADR and KAST → `full`) into `src/data/json/player-seasons.json`. Roles, `roleProvenance`, and accolades stay. Thin, incomplete, or ign-mismatched rows stay fallback. `--offline --apply` writes from cache with no network.
 
 Without `--dry-run` the script talks to HLTV. A full fallback corpus is hundreds of identities and thousands of player-years. Check remaining work with `--dry-run`, then run slowly and rerun the same command until remaining is 0.
 
@@ -129,7 +129,8 @@ Constants and the mapping live in `src/engine/ratings/reference.ts`. After chang
 - Zod schema, including regime-consistency
 - Unique ids; player-season id equals `{playerId}-{year}-{orgId}`
 - One nationality per `playerId` (shared nicks such as AdreN/adreN and NiKo/niko are separate careers)
-- 24 revision-pinned Majors and the declared played field size for each
+- 25 revision-pinned Majors and the declared played field size for each
+- One champion, one runner-up, and two semifinalists (shared 3rd–4th, or 3 and 4 after a third-place match)
 - Every roster has exactly five unique existing player-seasons whose org, year, and game match
 - No orphan player-seasons; coach `orgId`s resolve
 - Every referenced org logo, Major logo, and player photo file exists

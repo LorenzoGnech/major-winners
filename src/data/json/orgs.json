@@ -6,6 +6,12 @@
 		"logo": "/logos/00-nation.png"
 	},
 	{
+		"id": "100-thieves",
+		"name": "100 Thieves",
+		"country": "DK",
+		"logo": "/logos/100-thieves.png"
+	},
+	{
 		"id": "3dmax",
 		"name": "3DMAX",
 		"country": "DK",
@@ -70,6 +76,12 @@
 		"name": "Bad News Eagles",
 		"country": "XK",
 		"logo": "/logos/bad-news-eagles.png"
+	},
+	{
+		"id": "bb-team",
+		"name": "BB Team",
+		"country": "RU",
+		"logo": "/logos/bb-team.png"
 	},
 	{
 		"id": "betboom-team",
@@ -148,6 +160,12 @@
 		"name": "dAT Team",
 		"country": "RU",
 		"logo": "/logos/dat-team.png"
+	},
+	{
+		"id": "dendele-cs",
+		"name": "DENDELE CS",
+		"country": "BR",
+		"logo": "/logos/dendele-cs.png"
 	},
 	{
 		"id": "dreameaters",
@@ -298,6 +316,12 @@
 		"name": "GODSENT",
 		"country": "SE",
 		"logo": "/logos/godsent.png"
+	},
+	{
+		"id": "gosh",
+		"name": "GOSH",
+		"country": "MN",
+		"logo": "/logos/gosh.png"
 	},
 	{
 		"id": "grayhound-gaming",
@@ -534,6 +558,12 @@
 		"logo": "/logos/planetkey-dynamics.png"
 	},
 	{
+		"id": "pvision",
+		"name": "PVISION",
+		"country": "RU",
+		"logo": "/logos/pvision.png"
+	},
+	{
 		"id": "quantum-bellator-fire",
 		"name": "Quantum Bellator Fire",
 		"country": "RU",
@@ -712,6 +742,12 @@
 		"name": "The MongolZ",
 		"country": "MN",
 		"logo": "/logos/the-mongolz.png"
+	},
+	{
+		"id": "the-one",
+		"name": "The One",
+		"country": "RU",
+		"logo": "/logos/the-one.png"
 	},
 	{
 		"id": "thunderdownunder",

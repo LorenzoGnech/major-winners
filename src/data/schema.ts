@@ -225,16 +225,11 @@ export const playerSeasonSchema = z
 		}
 		if (row.dataRegime === "full") {
 			const stats = row.stats;
-			if (
-				!stats ||
-				stats.adr === undefined ||
-				stats.kast === undefined ||
-				stats.impact === undefined
-			) {
+			if (!stats || stats.adr === undefined || stats.kast === undefined) {
 				ctx.addIssue({
 					code: "custom",
 					path: ["stats"],
-					message: "regime full requires rating plus ADR, KAST, and impact",
+					message: "regime full requires rating plus ADR and KAST",
 				});
 			}
 		}

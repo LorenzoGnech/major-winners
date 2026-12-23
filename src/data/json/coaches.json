@@ -208,6 +208,19 @@
 		}
 	},
 	{
+		"id": "ashhh-2026-aurora-gaming",
+		"nick": "ashhh",
+		"realName": "ashhh",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "aurora-gaming",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
+			"antistrat": 1
+		}
+	},
+	{
 		"id": "ave-2018-north",
 		"nick": "ave",
 		"realName": "ave",
@@ -345,8 +358,8 @@
 		"year": 2026,
 		"orgId": "navi",
 		"modifiers": {
-			"comeback": 1,
-			"economy": 0,
+			"comeback": 2,
+			"economy": 1,
 			"antistrat": 1
 		}
 	},
@@ -465,6 +478,19 @@
 			"comeback": 0,
 			"economy": 1,
 			"antistrat": 1
+		}
+	},
+	{
+		"id": "box-2026-nemiga-gaming",
+		"nick": "boX",
+		"realName": "boX",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "nemiga-gaming",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 0
 		}
 	},
 	{
@@ -637,6 +663,19 @@
 		}
 	},
 	{
+		"id": "coachi-2026-dendele-cs",
+		"nick": "coachi",
+		"realName": "coachi",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 0
+		}
+	},
+	{
 		"id": "coachi-2026-sharks-esports",
 		"nick": "coachi",
 		"realName": "coachi",
@@ -659,7 +698,7 @@
 		"modifiers": {
 			"comeback": 1,
 			"economy": 1,
-			"antistrat": 0
+			"antistrat": 1
 		}
 	},
 	{
@@ -825,6 +864,19 @@
 		"nationality": "ZZ",
 		"year": 2026,
 		"orgId": "parivision",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 0
+		}
+	},
+	{
+		"id": "dastan-2026-pvision",
+		"nick": "dastan",
+		"realName": "dastan",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "pvision",
 		"modifiers": {
 			"comeback": 1,
 			"economy": 1,
@@ -1014,6 +1066,19 @@
 		}
 	},
 	{
+		"id": "enkay_j-2026-faze",
+		"nick": "enkay J",
+		"realName": "enkay J",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "faze",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 0
+		}
+	},
+	{
 		"id": "erkast-2024-flyquest",
 		"nick": "erkaSt",
 		"realName": "erkaSt",
@@ -1092,6 +1157,19 @@
 		}
 	},
 	{
+		"id": "fabre-2026-eternal-fire",
+		"nick": "Fabre",
+		"realName": "Fabre",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
+			"antistrat": 1
+		}
+	},
+	{
 		"id": "felippe1-2021-pain-gaming",
 		"nick": "felippe1",
 		"realName": "felippe1",
@@ -1150,6 +1228,19 @@
 		"nationality": "ZZ",
 		"year": 2023,
 		"orgId": "forze-esports",
+		"modifiers": {
+			"comeback": 0,
+			"economy": 1,
+			"antistrat": 1
+		}
+	},
+	{
+		"id": "fierce-2026-bb-team",
+		"nick": "Fierce",
+		"realName": "Fierce",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "bb-team",
 		"modifiers": {
 			"comeback": 0,
 			"economy": 1,
@@ -1235,6 +1326,19 @@
 		}
 	},
 	{
+		"id": "gla1ve-2026-100-thieves",
+		"nick": "gla1ve",
+		"realName": "gla1ve",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "100-thieves",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
+			"antistrat": 1
+		}
+	},
+	{
 		"id": "gob_b-2022-big",
 		"nick": "gob b",
 		"realName": "gob b",
@@ -1280,6 +1384,19 @@
 		"nationality": "ZZ",
 		"year": 2024,
 		"orgId": "cloud9",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 1
+		}
+	},
+	{
+		"id": "groove-2026-the-one",
+		"nick": "groove",
+		"realName": "groove",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "the-one",
 		"modifiers": {
 			"comeback": 1,
 			"economy": 1,
@@ -1409,6 +1526,19 @@
 		"realName": "hally",
 		"nationality": "ZZ",
 		"year": 2025,
+		"orgId": "team-spirit",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 1
+		}
+	},
+	{
+		"id": "hally-2026-team-spirit",
+		"nick": "hally",
+		"realName": "hally",
+		"nationality": "ZZ",
+		"year": 2026,
 		"orgId": "team-spirit",
 		"modifiers": {
 			"comeback": 1,
@@ -2497,6 +2627,19 @@
 		}
 	},
 	{
+		"id": "neo-2026-astralis",
+		"nick": "NEO",
+		"realName": "NEO",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "astralis",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
+			"antistrat": 1
+		}
+	},
+	{
 		"id": "next-2015-team-envyus",
 		"nick": "Next",
 		"realName": "Next",
@@ -2714,6 +2857,19 @@
 		"modifiers": {
 			"comeback": 1,
 			"economy": 1,
+			"antistrat": 1
+		}
+	},
+	{
+		"id": "redka-2026-chinggis-warriors",
+		"nick": "Redka",
+		"realName": "Redka",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "chinggis-warriors",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
 			"antistrat": 1
 		}
 	},
@@ -3090,7 +3246,7 @@
 		"orgId": "furia",
 		"modifiers": {
 			"comeback": 1,
-			"economy": 1,
+			"economy": 2,
 			"antistrat": 2
 		}
 	},
@@ -3121,6 +3277,19 @@
 		}
 	},
 	{
+		"id": "snappi-2026-heroic",
+		"nick": "Snappi",
+		"realName": "Snappi",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "heroic",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
+			"antistrat": 1
+		}
+	},
+	{
 		"id": "solaar-2019-syman-gaming",
 		"nick": "Solaar",
 		"realName": "Solaar",
@@ -3130,6 +3299,19 @@
 		"modifiers": {
 			"comeback": 0,
 			"economy": 1,
+			"antistrat": 1
+		}
+	},
+	{
+		"id": "splawik-2026-wildcard",
+		"nick": "splawik",
+		"realName": "splawik",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "wildcard",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 0,
 			"antistrat": 1
 		}
 	},
@@ -3394,6 +3576,19 @@
 		}
 	},
 	{
+		"id": "tacitus-2026-imperial-esports",
+		"nick": "tacitus",
+		"realName": "tacitus",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "imperial-esports",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 0
+		}
+	},
+	{
 		"id": "taz-2024-g2",
 		"nick": "TaZ",
 		"realName": "TaZ",
@@ -3417,6 +3612,19 @@
 			"comeback": 1,
 			"economy": 0,
 			"antistrat": 1
+		}
+	},
+	{
+		"id": "taz-2026-gosh",
+		"nick": "TaZ",
+		"realName": "TaZ",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "gosh",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
+			"antistrat": 0
 		}
 	},
 	{
@@ -3767,6 +3975,19 @@
 		"modifiers": {
 			"comeback": 1,
 			"economy": 0,
+			"antistrat": 1
+		}
+	},
+	{
+		"id": "xizt-2026-nip",
+		"nick": "Xizt",
+		"realName": "Xizt",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "nip",
+		"modifiers": {
+			"comeback": 1,
+			"economy": 1,
 			"antistrat": 1
 		}
 	},

@@ -6,8 +6,8 @@ import { assertValidDataset, collectDatasetIssues, DatasetValidationError } from
 describe("complete Major dataset", () => {
 	it("loads every played Major roster across all four rating regimes", () => {
 		const dataset = loadDataset();
-		expect(dataset.majors).toHaveLength(24);
-		expect(dataset.orgYears.filter((roster) => roster.kind === "major")).toHaveLength(511);
+		expect(dataset.majors).toHaveLength(25);
+		expect(dataset.orgYears.filter((roster) => roster.kind === "major")).toHaveLength(543);
 		expect(dataset.playerSeasons.length).toBeGreaterThan(2_000);
 		expect(dataset.orgYears.filter((roster) => roster.kind === "legacy")).toHaveLength(2);
 		expect(new Set(dataset.playerSeasons.map((season) => season.dataRegime))).toEqual(

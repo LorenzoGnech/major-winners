@@ -61,7 +61,7 @@ export function ignMatches(
 function inferRegime(season: PlayerSeason, row: ApplyableStats): DataRegime | undefined {
 	if (row.rating === undefined || row.kpr === undefined || row.dpr === undefined) return undefined;
 	if (season.year <= 2015) return "partial";
-	if (row.adr === undefined || row.kast === undefined || row.impact === undefined) return undefined;
+	if (row.adr === undefined || row.kast === undefined) return undefined;
 	return "full";
 }
 

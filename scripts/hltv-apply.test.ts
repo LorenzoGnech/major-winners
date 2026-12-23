@@ -96,6 +96,31 @@ describe("applyHltvRow", () => {
 		}
 	});
 
+	it("promotes Rating 3.0 rows without impact to full", () => {
+		const result = applyHltvRow(
+			fullFallback,
+			{
+				playerSeasonIds: [fullFallback.id],
+				nick: "s1mple",
+				ign: "s1mple",
+				year: 2018,
+				rating: 1.1,
+				kpr: 0.72,
+				dpr: 0.59,
+				adr: 71.1,
+				kast: 74.1,
+				mapsPlayed: 76,
+				sourceUrl: "https://www.hltv.org/stats/players/7998/s1mple",
+			},
+			options,
+		);
+		expect(result.ok).toBe(true);
+		if (result.ok) {
+			expect(result.season.dataRegime).toBe("full");
+			expect(result.season.stats?.impact).toBeUndefined();
+		}
+	});
+
 	it("leaves verified and thin samples unchanged", () => {
 		expect(applyHltvRow({ ...fullFallback, dataRegime: "full" }, undefined, options)).toMatchObject(
 			{

@@ -5,6 +5,17 @@ const PLAYER_ID_ALIASES: Readonly<Record<string, string>> = {
 	alex_british: "alex",
 	lucky_french: "lucky",
 	niko_bosnian: "niko",
+	bishop_turkish: "bishop",
+	fox_portuguese: "fox",
+	hades_polish: "hades",
+	hyper_polish: "hyper",
+	jt_south_african: "jt",
+	mouz_polish: "mouz",
+	ryu_lithuanian: "ryu",
+	scream_belgian: "scream",
+	sonic_south_african: "sonic",
+	zeus_ukrainian: "zeus",
+	zevy_brazilian: "zevy",
 };
 
 /**

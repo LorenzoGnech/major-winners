@@ -760,8 +760,8 @@ async function main() {
 	console.log(
 		`\n${majors.length} Majors · ${played} played rosters · ${players.length} player-seasons · ${verifiedPlacements} exact placement matches`,
 	);
-	if (majors.length !== 24) throw new Error(`expected 24 Majors, got ${majors.length}`);
-	if (played !== 511) throw new Error(`expected 511 played rosters, got ${played}`);
+	if (majors.length !== 25) throw new Error(`expected 25 Majors, got ${majors.length}`);
+	if (played !== 543) throw new Error(`expected 543 played rosters, got ${played}`);
 
 	if (WRITE) {
 		const orgYears = [...legacyRosters, ...rosters];

@@ -28,4 +28,5 @@ export const MAJOR_SOURCES: readonly MajorSource[] = [
 	{ id: "blast-austin-2025", page: "BLAST/Major/2025/Austin" },
 	{ id: "starladder-budapest-2025", page: "StarLadder/2025/Major" },
 	{ id: "iem-cologne-2026", page: "Intel Extreme Masters/2026/Cologne" },
+	{ id: "pgl-singapore-2026", page: "PGL/2026/Singapore" },
 ] as const;

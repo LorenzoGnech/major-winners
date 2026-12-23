@@ -248,7 +248,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -259,7 +260,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -499,6 +500,44 @@
 		}
 	},
 	{
+		"id": "adamb-2026-nip",
+		"playerId": "adamb",
+		"nick": "adamb",
+		"realName": "adamb",
+		"nationality": "SE",
+		"year": 2026,
+		"orgId": "nip",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20878/adamb?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.08,
+			"ratingVersion": "2.0",
+			"kpr": 0.69,
+			"dpr": 0.64,
+			"adr": 72.7,
+			"kast": 73.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/adamb/2026.png"
+	},
+	{
 		"id": "adams-2024-koi",
 		"playerId": "adams",
 		"nick": "adamS",
@@ -530,6 +569,153 @@
 			"adr": 77.9,
 			"kast": 73.3,
 			"impact": 1.06
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
+		"id": "adren_american-2013-team-ibuypower",
+		"playerId": "adren_american",
+		"nick": "adreN",
+		"realName": "adreN",
+		"nationality": "US",
+		"year": 2013,
+		"orgId": "team-ibuypower",
+		"photo": "/photos/players/adren_american/2013.jpg",
+		"game": "csgo",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "partial",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2013-01-01&endDate=2013-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.83,
+			"ratingVersion": "1.0",
+			"kpr": 0.57,
+			"dpr": 0.73
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
+		"id": "adren_american-2014-team-ibuypower",
+		"playerId": "adren_american",
+		"nick": "adreN",
+		"realName": "adreN",
+		"nationality": "US",
+		"year": 2014,
+		"orgId": "team-ibuypower",
+		"photo": "/photos/players/adren_american/2014.jpg",
+		"game": "csgo",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "partial",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2014-01-01&endDate=2014-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.97,
+			"ratingVersion": "1.0",
+			"kpr": 0.62,
+			"dpr": 0.61
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
+		"id": "adren_american-2015-liquid",
+		"playerId": "adren_american",
+		"nick": "adreN",
+		"realName": "adreN",
+		"nationality": "US",
+		"year": 2015,
+		"orgId": "liquid",
+		"photo": "/photos/players/adren_american/2015.jpg",
+		"game": "csgo",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "curated",
+			"source": "role-overrides.json"
+		},
+		"dataRegime": "partial",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2015-01-01&endDate=2015-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.89,
+			"ratingVersion": "1.0",
+			"kpr": 0.61,
+			"dpr": 0.69
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
+		"id": "adren_american-2016-liquid",
+		"playerId": "adren_american",
+		"nick": "adreN",
+		"realName": "adreN",
+		"nationality": "US",
+		"year": 2016,
+		"orgId": "liquid",
+		"photo": "/photos/players/adren_american/2016.jpg",
+		"game": "csgo",
+		"roles": [
+			"support",
+			"igl"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "curated",
+			"source": "role-overrides.json"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2016-01-01&endDate=2016-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.98,
+			"ratingVersion": "2.0",
+			"kpr": 0.61,
+			"dpr": 0.65,
+			"adr": 71.3,
+			"kast": 69.6,
+			"impact": 0.87
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -574,42 +760,6 @@
 		}
 	},
 	{
-		"id": "adren_american-2013-team-ibuypower",
-		"playerId": "adren_american",
-		"nick": "adreN",
-		"realName": "adreN",
-		"nationality": "US",
-		"year": 2013,
-		"orgId": "team-ibuypower",
-		"game": "csgo",
-		"roles": [
-			"entry",
-			"lurker"
-		],
-		"primaryRole": "entry",
-		"roleProvenance": {
-			"kind": "inferred",
-			"source": "roster-assignment"
-		},
-		"dataRegime": "partial",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2013-01-01&endDate=2013-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 0.83,
-			"ratingVersion": "1.0",
-			"kpr": 0.57,
-			"dpr": 0.73
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/adren_american/2013.jpg"
-	},
-	{
 		"id": "adren-2014-hellraisers",
 		"playerId": "adren",
 		"nick": "AdreN",
@@ -646,42 +796,6 @@
 		}
 	},
 	{
-		"id": "adren_american-2014-team-ibuypower",
-		"playerId": "adren_american",
-		"nick": "adreN",
-		"realName": "adreN",
-		"nationality": "US",
-		"year": 2014,
-		"orgId": "team-ibuypower",
-		"game": "csgo",
-		"roles": [
-			"entry",
-			"lurker"
-		],
-		"primaryRole": "entry",
-		"roleProvenance": {
-			"kind": "inferred",
-			"source": "roster-assignment"
-		},
-		"dataRegime": "partial",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2014-01-01&endDate=2014-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 0.97,
-			"ratingVersion": "1.0",
-			"kpr": 0.62,
-			"dpr": 0.61
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/adren_american/2014.jpg"
-	},
-	{
 		"id": "adren-2015-hellraisers",
 		"playerId": "adren",
 		"nick": "AdreN",
@@ -716,42 +830,6 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
-	},
-	{
-		"id": "adren_american-2015-liquid",
-		"playerId": "adren_american",
-		"nick": "adreN",
-		"realName": "adreN",
-		"nationality": "US",
-		"year": 2015,
-		"orgId": "liquid",
-		"game": "csgo",
-		"roles": [
-			"support",
-			"lurker"
-		],
-		"primaryRole": "support",
-		"roleProvenance": {
-			"kind": "curated",
-			"source": "role-overrides.json"
-		},
-		"dataRegime": "partial",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2015-01-01&endDate=2015-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 0.89,
-			"ratingVersion": "1.0",
-			"kpr": 0.61,
-			"dpr": 0.69
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/adren_american/2015.jpg"
 	},
 	{
 		"id": "adren-2016-gambit-gaming",
@@ -791,45 +869,6 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
-	},
-	{
-		"id": "adren_american-2016-liquid",
-		"playerId": "adren_american",
-		"nick": "adreN",
-		"realName": "adreN",
-		"nationality": "US",
-		"year": 2016,
-		"orgId": "liquid",
-		"game": "csgo",
-		"roles": [
-			"support",
-			"igl"
-		],
-		"primaryRole": "support",
-		"roleProvenance": {
-			"kind": "curated",
-			"source": "role-overrides.json"
-		},
-		"dataRegime": "full",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/7433/adren?startDate=2016-01-01&endDate=2016-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 0.98,
-			"ratingVersion": "2.0",
-			"kpr": 0.61,
-			"dpr": 0.65,
-			"adr": 71.3,
-			"kast": 69.6,
-			"impact": 0.87
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/adren_american/2016.jpg"
 	},
 	{
 		"id": "adren-2017-gambit-esports",
@@ -1213,7 +1252,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -1418,10 +1457,10 @@
 		"photo": "/photos/players/aizy/2017.png",
 		"game": "csgo",
 		"roles": [
-			"awp",
-			"entry"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "awp",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -1798,6 +1837,45 @@
 		}
 	},
 	{
+		"id": "alex_spanish-2021-movistar-riders",
+		"playerId": "alex_spanish",
+		"nick": "ALEX",
+		"realName": "ALEX",
+		"nationality": "ES",
+		"year": 2021,
+		"orgId": "movistar-riders",
+		"photo": "/photos/players/alex_spanish/2021.png",
+		"game": "csgo",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/8371/alex?startDate=2021-01-01&endDate=2021-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.05,
+			"ratingVersion": "2.0",
+			"kpr": 0.66,
+			"dpr": 0.62,
+			"adr": 72.7,
+			"kast": 69.9,
+			"impact": 1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
 		"id": "alex-2019-vitality",
 		"playerId": "alex",
 		"nick": "ALEX",
@@ -1835,45 +1913,6 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
-	},
-	{
-		"id": "alex_spanish-2021-movistar-riders",
-		"playerId": "alex_spanish",
-		"nick": "ALEX",
-		"realName": "ALEX",
-		"nationality": "ES",
-		"year": 2021,
-		"orgId": "movistar-riders",
-		"game": "csgo",
-		"roles": [
-			"igl",
-			"support"
-		],
-		"primaryRole": "igl",
-		"roleProvenance": {
-			"kind": "inferred",
-			"source": "roster-assignment"
-		},
-		"dataRegime": "full",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/8371/alex?startDate=2021-01-01&endDate=2021-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 1.05,
-			"ratingVersion": "2.0",
-			"kpr": 0.66,
-			"dpr": 0.62,
-			"adr": 72.7,
-			"kast": 69.9,
-			"impact": 1
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/alex_spanish/2021.png"
 	},
 	{
 		"id": "alex666-2025-b8",
@@ -2184,6 +2223,42 @@
 		}
 	},
 	{
+		"id": "alistair-2026-flyquest",
+		"playerId": "alistair",
+		"nick": "aliStair",
+		"realName": "aliStair",
+		"nationality": "AU",
+		"year": 2026,
+		"orgId": "flyquest",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 69,
+			"attributes": {},
+			"rationale": "Placement-based fallback for FlyQuest at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/alistair/2026.png"
+	},
+	{
 		"id": "alistair-2026-thunderdownunder",
 		"playerId": "alistair",
 		"nick": "aliStair",
@@ -2415,7 +2490,7 @@
 		"playerId": "alpha",
 		"nick": "alpha",
 		"realName": "alpha",
-		"nationality": "ZZ",
+		"nationality": "RU",
 		"year": 2022,
 		"orgId": "cloud9",
 		"photo": "/photos/players/alpha/2022.png",
@@ -2425,7 +2500,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -2975,6 +3051,44 @@
 		}
 	},
 	{
+		"id": "anlelele-2026-astralis",
+		"playerId": "anlelele",
+		"nick": "Anlelele",
+		"realName": "Anlelele",
+		"nationality": "VN",
+		"year": 2026,
+		"orgId": "astralis",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20417/anlelele?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.09,
+			"ratingVersion": "2.0",
+			"kpr": 0.7,
+			"dpr": 0.65,
+			"adr": 75.4,
+			"kast": 74.2
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/anlelele/2026.png"
+	},
+	{
 		"id": "annihilation-2022-ihc-esports",
 		"playerId": "annihilation",
 		"nick": "ANNIHILATION",
@@ -3171,10 +3285,10 @@
 		"photo": "/photos/players/apex/2015.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"igl"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -3630,7 +3744,7 @@
 		"playerId": "aqua",
 		"nick": "Aqua",
 		"realName": "Aqua",
-		"nationality": "ZZ",
+		"nationality": "DE",
 		"year": 2021,
 		"orgId": "big",
 		"photo": "/photos/players/aqua/2021.png",
@@ -3640,7 +3754,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -3945,10 +4060,10 @@
 		"photo": "/photos/players/art/2024.png",
 		"game": "cs2",
 		"roles": [
-			"igl",
-			"support"
+			"awp",
+			"igl"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -4052,6 +4167,44 @@
 		}
 	},
 	{
+		"id": "artfr0st-2026-the-one",
+		"playerId": "artfr0st",
+		"nick": "ArtFr0st",
+		"realName": "ArtFr0st",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "the-one",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/21348/artfr0st?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.11,
+			"ratingVersion": "2.0",
+			"kpr": 0.69,
+			"dpr": 0.52,
+			"adr": 69.3,
+			"kast": 75.2
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/artfr0st/2026.png"
+	},
+	{
 		"id": "arya-2016-splyce",
 		"playerId": "arya",
 		"nick": "arya",
@@ -4089,6 +4242,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "asap-2026-gosh",
+		"playerId": "asap",
+		"nick": "asap",
+		"realName": "asap",
+		"nationality": "AU",
+		"year": 2026,
+		"orgId": "gosh",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 67,
+			"attributes": {},
+			"rationale": "Placement-based fallback for GOSH at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/asap/2026.png"
 	},
 	{
 		"id": "asap-2026-thunderdownunder",
@@ -4144,7 +4333,8 @@
 		],
 		"primaryRole": "entry",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -4155,7 +4345,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -4334,7 +4524,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -4743,6 +4934,44 @@
 		}
 	},
 	{
+		"id": "ax1le-2026-the-one",
+		"playerId": "ax1le",
+		"nick": "Ax1Le",
+		"realName": "Ax1Le",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "the-one",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/16555/ax1le?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.09,
+			"ratingVersion": "2.0",
+			"kpr": 0.69,
+			"dpr": 0.67,
+			"adr": 79.7,
+			"kast": 72.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/ax1le/2026.png"
+	},
+	{
 		"id": "azk-2013-team-ibuypower",
 		"playerId": "azk",
 		"nick": "AZK",
@@ -4829,7 +5058,8 @@
 		],
 		"primaryRole": "awp",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -4840,7 +5070,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -5052,7 +5282,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -5098,7 +5329,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -5248,7 +5479,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for FlipSid3 Tactics at ELEAGUE Major Boston 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for FlipSid3 Tactics at ELEAGUE Major Boston 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -5661,7 +5892,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -5772,7 +6004,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -5908,6 +6141,42 @@
 		}
 	},
 	{
+		"id": "belchonokk-2026-the-one",
+		"playerId": "belchonokk",
+		"nick": "BELCHONOKK",
+		"realName": "BELCHONOKK",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "the-one",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 78,
+			"attributes": {},
+			"rationale": "Placement-based fallback for The One at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/belchonokk/2026.png"
+	},
+	{
 		"id": "bendji-2014-flipsid3-tactics",
 		"playerId": "bendji",
 		"nick": "BENDJI",
@@ -5922,7 +6191,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -5933,7 +6203,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for FlipSid3 Tactics at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for FlipSid3 Tactics at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -6197,7 +6467,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -6635,6 +6905,40 @@
 		}
 	},
 	{
+		"id": "bntet-2026-gosh",
+		"playerId": "bntet",
+		"nick": "BnTeT",
+		"realName": "BnTeT",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "gosh",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 substitute"
+		},
+		"curated": {
+			"ovr": 66,
+			"attributes": {},
+			"rationale": "Conservative substitute fallback for GOSH at PGL Major Singapore 2026."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/bntet/2026.png"
+	},
+	{
 		"id": "bodyy-2016-g2",
 		"playerId": "bodyy",
 		"nick": "bodyy",
@@ -6805,7 +7109,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -7079,7 +7384,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -7553,6 +7858,42 @@
 		}
 	},
 	{
+		"id": "boombl4-2026-bb-team",
+		"playerId": "boombl4",
+		"nick": "Boombl4",
+		"realName": "Boombl4",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "bb-team",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 73,
+			"attributes": {},
+			"rationale": "Placement-based fallback for BB Team at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/boombl4/2026.png"
+	},
+	{
 		"id": "boombl4-2026-betboom-team",
 		"playerId": "boombl4",
 		"nick": "Boombl4",
@@ -7879,7 +8220,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -8405,6 +8747,42 @@
 		}
 	},
 	{
+		"id": "brollan-2026-heroic",
+		"playerId": "brollan",
+		"nick": "Brollan",
+		"realName": "Brollan",
+		"nationality": "SE",
+		"year": 2026,
+		"orgId": "heroic",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 67,
+			"attributes": {},
+			"rationale": "Placement-based fallback for HEROIC at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/brollan/2026.png"
+	},
+	{
 		"id": "brollan-2026-mouz",
 		"playerId": "brollan",
 		"nick": "Brollan",
@@ -8497,7 +8875,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -8526,10 +8905,10 @@
 		"photo": "/photos/players/buda/2022.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -9275,7 +9654,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -9982,7 +10361,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -10132,7 +10512,8 @@
 		],
 		"primaryRole": "igl",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -10143,7 +10524,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -10179,7 +10560,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -10576,6 +10957,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "chelo-2026-imperial-esports",
+		"playerId": "chelo",
+		"nick": "chelo",
+		"realName": "chelo",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "imperial-esports",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/10566/chelo?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.03,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.68,
+			"adr": 72.7,
+			"kast": 73.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/chelo/2026.png"
 	},
 	{
 		"id": "chengking-2025-rare-atom",
@@ -10982,7 +11401,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -11451,7 +11871,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Spirit at FACEIT Major: London 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Spirit at FACEIT Major: London 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -11562,7 +11982,7 @@
 		"curated": {
 			"ovr": 85,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Luminosity Gaming at MLG Major Championship: Columbus 2016; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Luminosity Gaming at MLG Major Championship: Columbus 2016; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -11999,6 +12419,44 @@
 		}
 	},
 	{
+		"id": "cool4st-2026-chinggis-warriors",
+		"playerId": "cool4st",
+		"nick": "cool4st",
+		"realName": "cool4st",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "chinggis-warriors",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/19537/cool4st?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.1,
+			"ratingVersion": "2.0",
+			"kpr": 0.71,
+			"dpr": 0.63,
+			"adr": 74,
+			"kast": 71.2
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/cool4st/2026.png"
+	},
+	{
 		"id": "cruc1al-2023-into-the-breach",
 		"playerId": "cruc1al",
 		"nick": "CRUC1AL",
@@ -12155,6 +12613,44 @@
 		}
 	},
 	{
+		"id": "cxzi-2026-wildcard",
+		"playerId": "cxzi",
+		"nick": "Cxzi",
+		"realName": "Cxzi",
+		"nationality": "US",
+		"year": 2026,
+		"orgId": "wildcard",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/17353/cxzi?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.03,
+			"ratingVersion": "2.0",
+			"kpr": 0.67,
+			"dpr": 0.72,
+			"adr": 76,
+			"kast": 70.7
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/cxzi/2026.png"
+	},
+	{
 		"id": "cype-2014-lgb-esports",
 		"playerId": "cype",
 		"nick": "cype",
@@ -12269,6 +12765,40 @@
 		}
 	},
 	{
+		"id": "d10s-2026-dendele-cs",
+		"playerId": "d10s",
+		"nick": "D10S",
+		"realName": "D10S",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 substitute"
+		},
+		"curated": {
+			"ovr": 66,
+			"attributes": {},
+			"rationale": "Conservative substitute fallback for DENDELE CS at PGL Major Singapore 2026."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/d10s/2026.png"
+	},
+	{
 		"id": "d10s-2026-sharks-esports",
 		"playerId": "d10s",
 		"nick": "D10S",
@@ -12283,7 +12813,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -12300,6 +12831,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "d1ledez-2026-bb-team",
+		"playerId": "d1ledez",
+		"nick": "d1Ledez",
+		"realName": "d1Ledez",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "bb-team",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 72,
+			"attributes": {},
+			"rationale": "Placement-based fallback for BB Team at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/d1ledez/2026.png"
 	},
 	{
 		"id": "d1ledez-2026-betboom-team",
@@ -12485,7 +13052,7 @@
 		"curated": {
 			"ovr": 67,
 			"attributes": {},
-			"rationale": "Placement-based fallback for NRG at StarLadder Budapest Major 2025; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for NRG at StarLadder Budapest Major 2025; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -12521,7 +13088,7 @@
 		"curated": {
 			"ovr": 72,
 			"attributes": {},
-			"rationale": "Best placement-based fallback for 9z Team in 2022, from Intel Extreme Masters Rio Major 2022; TeamCard slot supplies the provisional role."
+			"rationale": "Best placement-based fallback for 9z Team in 2022, from Intel Extreme Masters Rio Major 2022; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -13016,7 +13583,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for HellRaisers at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for HellRaisers at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -13068,7 +13635,7 @@
 		"playerId": "decenty",
 		"nick": "decenty",
 		"realName": "decenty",
-		"nationality": "ZZ",
+		"nationality": "BR",
 		"year": 2021,
 		"orgId": "furia-esports",
 		"photo": "/photos/players/decenty/2021.png",
@@ -13078,7 +13645,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -13111,7 +13679,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -13245,6 +13814,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "decenty-2026-imperial-esports",
+		"playerId": "decenty",
+		"nick": "decenty",
+		"realName": "decenty",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "imperial-esports",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20183/decenty?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.13,
+			"ratingVersion": "2.0",
+			"kpr": 0.74,
+			"dpr": 0.65,
+			"adr": 80.4,
+			"kast": 75.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/decenty/2026.png"
 	},
 	{
 		"id": "deemo-2025-pain-gaming",
@@ -13608,7 +14215,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -13619,7 +14227,7 @@
 		"curated": {
 			"ovr": 77,
 			"attributes": {},
-			"rationale": "Placement-based fallback for PENTA Sports at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for PENTA Sports at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -14086,10 +14694,10 @@
 		"photo": "/photos/players/dennis/2019.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -14203,10 +14811,10 @@
 		"photo": "/photos/players/desi/2014.jpg",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -14220,7 +14828,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team iBUYPOWER at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team iBUYPOWER at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -14294,7 +14902,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -14330,13 +14938,49 @@
 		"curated": {
 			"ovr": 70,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Astralis at StarLadder Budapest Major 2025; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Astralis at StarLadder Budapest Major 2025; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "dev1ce-2026-100-thieves",
+		"playerId": "dev1ce",
+		"nick": "dev1ce",
+		"realName": "dev1ce",
+		"nationality": "DK",
+		"year": 2026,
+		"orgId": "100-thieves",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 73,
+			"attributes": {},
+			"rationale": "Placement-based fallback for 100 Thieves at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/dev1ce/2026.png"
 	},
 	{
 		"id": "deviant-2014-bravado-gaming",
@@ -14353,7 +14997,8 @@
 		],
 		"primaryRole": "lurker",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -14364,7 +15009,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -15280,7 +15925,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Spirit at FACEIT Major: London 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Spirit at FACEIT Major: London 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -15316,7 +15961,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Spirit at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Spirit at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -15374,10 +16019,10 @@
 		"photo": "/photos/players/disco_doplan/2017.png",
 		"game": "csgo",
 		"roles": [
-			"awp",
+			"lurker",
 			"entry"
 		],
-		"primaryRole": "awp",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -15474,6 +16119,74 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "dmrr-2026-bb-team",
+		"playerId": "dmrr",
+		"nick": "dmrr",
+		"realName": "dmrr",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "bb-team",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 substitute"
+		},
+		"curated": {
+			"ovr": 71,
+			"attributes": {},
+			"rationale": "Conservative substitute fallback for BB Team at PGL Major Singapore 2026."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
+		"id": "doc-2026-dendele-cs",
+		"playerId": "doc",
+		"nick": "doc",
+		"realName": "doc",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"game": "cs2",
+		"roles": [
+			"entry"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 69,
+			"attributes": {},
+			"rationale": "Placement-based fallback for DENDELE CS at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/doc/2026.png"
 	},
 	{
 		"id": "doc-2026-sharks-esports",
@@ -15962,7 +16675,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for FURIA Esports at PGL Major Stockholm 2021; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for FURIA Esports at PGL Major Stockholm 2021; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -16134,7 +16847,7 @@
 		"nationality": "SE",
 		"year": 2009,
 		"orgId": "fnatic",
-		"photo": "/photos/players/dsn/2009.png",
+		"photo": "/photos/players/dsn/2009.jpg",
 		"game": "cs16",
 		"roles": [
 			"support",
@@ -16183,7 +16896,8 @@
 		],
 		"primaryRole": "lurker",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -16194,7 +16908,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for FlipSid3 Tactics at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for FlipSid3 Tactics at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -19014,7 +19728,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Reason Gaming at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Reason Gaming at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -19728,10 +20442,10 @@
 		"photo": "/photos/players/fame/2022.png",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -19833,6 +20547,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "fame-2026-the-one",
+		"playerId": "fame",
+		"nick": "fame",
+		"realName": "fame",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "the-one",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20101/fame?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.07,
+			"ratingVersion": "2.0",
+			"kpr": 0.66,
+			"dpr": 0.65,
+			"adr": 70.2,
+			"kast": 73.1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/fame/2026.png"
 	},
 	{
 		"id": "fang-2022-complexity",
@@ -20106,6 +20858,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "fazery-2026-navi",
+		"playerId": "fazery",
+		"nick": "FAZERY",
+		"realName": "FAZERY",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "navi",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/25060/fazery?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.07,
+			"ratingVersion": "2.0",
+			"kpr": 0.66,
+			"dpr": 0.69,
+			"adr": 74.6,
+			"kast": 72.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/fazery/2026.png"
 	},
 	{
 		"id": "fear-2024-passion-ua",
@@ -20867,7 +21657,7 @@
 		"curated": {
 			"ovr": 67,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Gaimin Gladiators at Intel Extreme Masters Cologne Major 2026; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Gaimin Gladiators at Intel Extreme Masters Cologne Major 2026; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -21033,10 +21823,10 @@
 		"photo": "/photos/players/fifflaren/2014.jpg",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -21150,10 +21940,10 @@
 		"photo": "/photos/players/fitch/2019.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -21374,6 +22164,44 @@
 		}
 	},
 	{
+		"id": "fl1t-2026-pvision",
+		"playerId": "fl1t",
+		"nick": "FL1T",
+		"realName": "FL1T",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "pvision",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/12732/fl1t?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.01,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.67,
+			"adr": 74.9,
+			"kast": 73.8
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/fl1t/2026.png"
+	},
+	{
 		"id": "fl4mus-2024-gamerlegion",
 		"playerId": "fl4mus",
 		"nick": "FL4MUS",
@@ -21540,10 +22368,10 @@
 		"photo": "/photos/players/flamez/2023.png",
 		"game": "csgo",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -21713,7 +22541,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -23105,10 +23933,10 @@
 		"photo": "/photos/players/fox/2017.png",
 		"game": "csgo",
 		"roles": [
-			"awp",
+			"lurker",
 			"entry"
 		],
-		"primaryRole": "awp",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -23183,7 +24011,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -23200,6 +24029,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "fr3nd-2026-wildcard",
+		"playerId": "fr3nd",
+		"nick": "fr3nd",
+		"realName": "fr3nd",
+		"nationality": "PL",
+		"year": 2026,
+		"orgId": "wildcard",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20018/fr3nd?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.05,
+			"ratingVersion": "2.0",
+			"kpr": 0.68,
+			"dpr": 0.59,
+			"adr": 68.3,
+			"kast": 73.5
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/fr3nd/2026.png"
 	},
 	{
 		"id": "freakazoid-2015-cloud9",
@@ -23809,6 +24676,44 @@
 		}
 	},
 	{
+		"id": "frozen-2026-faze",
+		"playerId": "frozen",
+		"nick": "frozen",
+		"realName": "frozen",
+		"nationality": "SK",
+		"year": 2026,
+		"orgId": "faze",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/9960/frozen?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.16,
+			"ratingVersion": "2.0",
+			"kpr": 0.71,
+			"dpr": 0.64,
+			"adr": 78.3,
+			"kast": 75.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/frozen/2026.png"
+	},
+	{
 		"id": "fugly-2015-liquid",
 		"playerId": "fugly",
 		"nick": "FugLy",
@@ -23991,6 +24896,44 @@
 		}
 	},
 	{
+		"id": "fury5k-2026-chinggis-warriors",
+		"playerId": "fury5k",
+		"nick": "fury5k",
+		"realName": "fury5k",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "chinggis-warriors",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/21428/fury5k?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.98,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.71,
+			"adr": 72.7,
+			"kast": 67.1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/fury5k/2026.png"
+	},
+	{
 		"id": "fxy0-2014-epsilon-esports",
 		"playerId": "fxy0",
 		"nick": "fxy0",
@@ -24018,7 +24961,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Epsilon eSports at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Epsilon eSports at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -24158,7 +25101,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -24175,6 +25119,41 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "gafolo-2026-dendele-cs",
+		"playerId": "gafolo",
+		"nick": "gafolo",
+		"realName": "gafolo",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"game": "cs2",
+		"roles": [
+			"igl"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 68,
+			"attributes": {},
+			"rationale": "Placement-based fallback for DENDELE CS at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/gafolo/2026.png"
 	},
 	{
 		"id": "gafolo-2026-sharks-esports",
@@ -24440,6 +25419,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "gizmy-2026-100-thieves",
+		"playerId": "gizmy",
+		"nick": "Gizmy",
+		"realName": "Gizmy",
+		"nationality": "UK",
+		"year": 2026,
+		"orgId": "100-thieves",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 72,
+			"attributes": {},
+			"rationale": "Placement-based fallback for 100 Thieves at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/gizmy/2026.png"
 	},
 	{
 		"id": "gizmy-2026-monte",
@@ -25133,10 +26148,10 @@
 		"photo": "/photos/players/golden/2018.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"support",
+			"igl"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -25371,7 +26386,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -25848,6 +26864,40 @@
 		}
 	},
 	{
+		"id": "gruby-2026-faze",
+		"playerId": "gruby",
+		"nick": "GruBy",
+		"realName": "GruBy",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "faze",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 substitute"
+		},
+		"curated": {
+			"ovr": 66,
+			"attributes": {},
+			"rationale": "Conservative substitute fallback for FaZe Clan at PGL Major Singapore 2026."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/gruby/2026.png"
+	},
+	{
 		"id": "guardian-2014-navi",
 		"playerId": "guardian",
 		"nick": "GuardiaN",
@@ -26083,7 +27133,7 @@
 		"nationality": "SE",
 		"year": 2009,
 		"orgId": "fnatic",
-		"photo": "/photos/players/gux/2009.png",
+		"photo": "/photos/players/gux/2009.jpg",
 		"game": "cs16",
 		"roles": [
 			"awp",
@@ -26916,7 +27966,7 @@
 		"curated": {
 			"ovr": 70,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Space Soldiers at FACEIT Major: London 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Space Soldiers at FACEIT Major: London 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -27066,7 +28116,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Clan-Mystik at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Clan-Mystik at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -27206,7 +28256,8 @@
 		],
 		"primaryRole": "entry",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -27217,7 +28268,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -27957,6 +29008,44 @@
 		}
 	},
 	{
+		"id": "hext-2026-wildcard",
+		"playerId": "hext",
+		"nick": "HexT",
+		"realName": "HexT",
+		"nationality": "CA",
+		"year": 2026,
+		"orgId": "wildcard",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/18838/hext?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.09,
+			"ratingVersion": "2.0",
+			"kpr": 0.67,
+			"dpr": 0.62,
+			"adr": 70.8,
+			"kast": 72.7
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/hext/2026.png"
+	},
+	{
 		"id": "hiko-2013-complexity",
 		"playerId": "hiko",
 		"nick": "Hiko",
@@ -28296,6 +29385,44 @@
 		}
 	},
 	{
+		"id": "history-2026-9z-team",
+		"playerId": "history",
+		"nick": "history",
+		"realName": "history",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "9z-team",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20939/history?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.1,
+			"ratingVersion": "2.0",
+			"kpr": 0.72,
+			"dpr": 0.59,
+			"adr": 71.1,
+			"kast": 74.1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/history/2026.png"
+	},
+	{
 		"id": "hobbit-2017-gambit-esports",
 		"playerId": "hobbit",
 		"nick": "HObbit",
@@ -28530,6 +29657,44 @@
 		}
 	},
 	{
+		"id": "hobbit-2026-pvision",
+		"playerId": "hobbit",
+		"nick": "HObbit",
+		"realName": "HObbit",
+		"nationality": "KZ",
+		"year": 2026,
+		"orgId": "pvision",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/8528/hobbit?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.98,
+			"ratingVersion": "2.0",
+			"kpr": 0.61,
+			"dpr": 0.65,
+			"adr": 70.1,
+			"kast": 70.9
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/hobbit/2026.png"
+	},
+	{
 		"id": "holy-2026-heroic",
 		"playerId": "holy",
 		"nick": "HOLY",
@@ -28543,7 +29708,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -29054,7 +30220,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for G2 Esports at PGL Major Antwerp 2022; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for G2 Esports at PGL Major Antwerp 2022; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -29324,13 +30490,47 @@
 		"curated": {
 			"ovr": 72,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vega Squadron at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vega Squadron at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "hydro2k-2026-eternal-fire",
+		"playerId": "hydro2k",
+		"nick": "Hydro2K",
+		"realName": "Hydro2K",
+		"nationality": "TR",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 substitute"
+		},
+		"curated": {
+			"ovr": 68,
+			"attributes": {},
+			"rationale": "Conservative substitute fallback for Eternal Fire at PGL Major Singapore 2026."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/hydro2k/2026.png"
 	},
 	{
 		"id": "hyper-2015-team-ebettle",
@@ -30809,10 +32009,10 @@
 		"photo": "/photos/players/jabbi/2022.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -31540,6 +32740,42 @@
 		}
 	},
 	{
+		"id": "jame-2026-pvision",
+		"playerId": "jame",
+		"nick": "Jame",
+		"realName": "Jame",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "pvision",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"awp"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 70,
+			"attributes": {},
+			"rationale": "Placement-based fallback for PVISION at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jame/2026.png"
+	},
+	{
 		"id": "james-2015-team-immunity",
 		"playerId": "james",
 		"nick": "James",
@@ -31847,6 +33083,42 @@
 		}
 	},
 	{
+		"id": "jboen-2026-faze",
+		"playerId": "jboen",
+		"nick": "JBOEN",
+		"realName": "JBOEN",
+		"nationality": "DK",
+		"year": 2026,
+		"orgId": "faze",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 68,
+			"attributes": {},
+			"rationale": "Placement-based fallback for FaZe Clan at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jboen/2026.png"
+	},
+	{
 		"id": "jcobbb-2025-faze",
 		"playerId": "jcobbb",
 		"nick": "jcobbb",
@@ -31884,6 +33156,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "jcobbb-2026-faze",
+		"playerId": "jcobbb",
+		"nick": "jcobbb",
+		"realName": "jcobbb",
+		"nationality": "PL",
+		"year": 2026,
+		"orgId": "faze",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22383/jcobbb?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.01,
+			"ratingVersion": "2.0",
+			"kpr": 0.64,
+			"dpr": 0.68,
+			"adr": 71.1,
+			"kast": 71.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jcobbb/2026.png"
 	},
 	{
 		"id": "jdc-2021-mouz",
@@ -32091,10 +33401,10 @@
 		"photo": "/photos/players/jdm64/2015.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
+			"awp",
 			"entry"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -32166,10 +33476,10 @@
 		"photo": "/photos/players/jdm64/2016.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -32624,6 +33934,42 @@
 		}
 	},
 	{
+		"id": "jimpphat-2026-aurora-gaming",
+		"playerId": "jimpphat",
+		"nick": "Jimpphat",
+		"realName": "Jimpphat",
+		"nationality": "FI",
+		"year": 2026,
+		"orgId": "aurora-gaming",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 73,
+			"attributes": {},
+			"rationale": "Placement-based fallback for Aurora Gaming at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jimpphat/2026.png"
+	},
+	{
 		"id": "jimpphat-2026-mouz",
 		"playerId": "jimpphat",
 		"nick": "Jimpphat",
@@ -32957,7 +34303,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vox Eminor at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vox Eminor at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -33428,6 +34774,40 @@
 		}
 	},
 	{
+		"id": "jl-2026-vitality",
+		"playerId": "jl",
+		"nick": "jL",
+		"realName": "jL",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "vitality",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 substitute"
+		},
+		"curated": {
+			"ovr": 74,
+			"attributes": {},
+			"rationale": "Conservative substitute fallback for Team Vitality at PGL Major Singapore 2026."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jl/2026.png"
+	},
+	{
 		"id": "jmqa-2018-quantum-bellator-fire",
 		"playerId": "jmqa",
 		"nick": "jmqa",
@@ -33559,7 +34939,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -33576,6 +34957,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "jorko-2026-liquid",
+		"playerId": "jorko",
+		"nick": "Jorko",
+		"realName": "Jorko",
+		"nationality": "BG",
+		"year": 2026,
+		"orgId": "liquid",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/24203/jorko?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.04,
+			"ratingVersion": "2.0",
+			"kpr": 0.68,
+			"dpr": 0.6,
+			"adr": 69.1,
+			"kast": 73
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jorko/2026.png"
 	},
 	{
 		"id": "jota-2022-mibr",
@@ -33771,6 +35190,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "jottaaa-2026-eternal-fire",
+		"playerId": "jottaaa",
+		"nick": "jottAAA",
+		"realName": "jottAAA",
+		"nationality": "TR",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 70,
+			"attributes": {},
+			"rationale": "Placement-based fallback for Eternal Fire at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jottaaa/2026.png"
 	},
 	{
 		"id": "jr-2017-vega-squadron",
@@ -34085,6 +35540,44 @@
 		}
 	},
 	{
+		"id": "jt-2026-liquid",
+		"playerId": "jt",
+		"nick": "JT",
+		"realName": "JT",
+		"nationality": "ZA",
+		"year": 2026,
+		"orgId": "liquid",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/11630/jt?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.94,
+			"ratingVersion": "2.0",
+			"kpr": 0.57,
+			"dpr": 0.68,
+			"adr": 65.7,
+			"kast": 70.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/jt/2026.png"
+	},
+	{
 		"id": "juanflatroo-2022-bad-news-eagles",
 		"playerId": "juanflatroo",
 		"nick": "juanflatroo",
@@ -34173,10 +35666,10 @@
 		"photo": "/photos/players/jugi/2018.png",
 		"game": "csgo",
 		"roles": [
-			"awp",
+			"lurker",
 			"entry"
 		],
-		"primaryRole": "awp",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -34910,7 +36403,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -34943,7 +36437,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -35054,7 +36549,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -35110,6 +36606,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "kair0n-2026-nemiga-gaming",
+		"playerId": "kair0n",
+		"nick": "KaiR0N-",
+		"realName": "KaiR0N-",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "nemiga-gaming",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/19920/kair0n?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.05,
+			"ratingVersion": "2.0",
+			"kpr": 0.72,
+			"dpr": 0.73,
+			"adr": 78.1,
+			"kast": 70.6
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/kair0n/2026.png"
 	},
 	{
 		"id": "karrigan-2013-n-faculty",
@@ -35777,7 +37311,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -35979,7 +37514,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for BIG at ELEAGUE Major Boston 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for BIG at ELEAGUE Major Boston 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -36295,10 +37830,10 @@
 		"photo": "/photos/players/kennys/2017.png",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"awp"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -36827,6 +38362,44 @@
 		}
 	},
 	{
+		"id": "khan-2026-nemiga-gaming",
+		"playerId": "khan",
+		"nick": "khaN",
+		"realName": "khaN",
+		"nationality": "KZ",
+		"year": 2026,
+		"orgId": "nemiga-gaming",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/23317/khan?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.04,
+			"ratingVersion": "2.0",
+			"kpr": 0.7,
+			"dpr": 0.62,
+			"adr": 69.5,
+			"kast": 70.6
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/khan/2026.png"
+	},
+	{
 		"id": "khrn-2015-3dmax",
 		"playerId": "khrn",
 		"nick": "KHRN",
@@ -36888,7 +38461,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Natus Vincere at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Natus Vincere at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -36911,7 +38484,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -37159,10 +38733,10 @@
 		"photo": "/photos/players/kioshima/2016.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -37315,10 +38889,10 @@
 		"photo": "/photos/players/kjaerbye/2014.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
+			"awp",
 			"entry"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -37465,10 +39039,10 @@
 		"photo": "/photos/players/kjaerbye/2018.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
+			"awp",
 			"entry"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -37726,6 +39300,41 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "koala-2026-dendele-cs",
+		"playerId": "koala",
+		"nick": "koala",
+		"realName": "koala",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"game": "cs2",
+		"roles": [
+			"support"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 68,
+			"attributes": {},
+			"rationale": "Placement-based fallback for DENDELE CS at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/koala/2026.png"
 	},
 	{
 		"id": "koala-2026-sharks-esports",
@@ -38268,6 +39877,44 @@
 		}
 	},
 	{
+		"id": "krimbo-2026-nip",
+		"playerId": "krimbo",
+		"nick": "Krimbo",
+		"realName": "Krimbo",
+		"nationality": "DE",
+		"year": 2026,
+		"orgId": "nip",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/19899/krimbo?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.07,
+			"ratingVersion": "2.0",
+			"kpr": 0.64,
+			"dpr": 0.6,
+			"adr": 71,
+			"kast": 73.6
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/krimbo/2026.png"
+	},
+	{
 		"id": "krimz-2013-lgb-esports",
 		"playerId": "krimz",
 		"nick": "KRiMZ",
@@ -38501,10 +40148,10 @@
 		"photo": "/photos/players/krimz/2018.png",
 		"game": "csgo",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -39223,6 +40870,44 @@
 		}
 	},
 	{
+		"id": "ksloks-2026-legacy",
+		"playerId": "ksloks",
+		"nick": "ksloks",
+		"realName": "ksloks",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "legacy",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22182/ksloks?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.04,
+			"ratingVersion": "2.0",
+			"kpr": 0.67,
+			"dpr": 0.64,
+			"adr": 73.4,
+			"kast": 74
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/ksloks/2026.png"
+	},
+	{
 		"id": "kucher-2013-astana-dragons",
 		"playerId": "kucher",
 		"nick": "kUcheR",
@@ -39407,6 +41092,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "kvem-2026-eternal-fire",
+		"playerId": "kvem",
+		"nick": "Kvem",
+		"realName": "Kvem",
+		"nationality": "UA",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/21452/kvem?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.09,
+			"ratingVersion": "2.0",
+			"kpr": 0.71,
+			"dpr": 0.68,
+			"adr": 81,
+			"kast": 74.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/kvem/2026.png"
 	},
 	{
 		"id": "kvik-2018-quantum-bellator-fire",
@@ -39875,6 +41598,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "kyxsan-2026-aurora-gaming",
+		"playerId": "kyxsan",
+		"nick": "kyxsan",
+		"realName": "kyxsan",
+		"nationality": "MK",
+		"year": 2026,
+		"orgId": "aurora-gaming",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 72,
+			"attributes": {},
+			"rationale": "Placement-based fallback for Aurora Gaming at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/kyxsan/2026.png"
 	},
 	{
 		"id": "kyxsan-2026-team-falcons",
@@ -40937,10 +42696,10 @@
 		"photo": "/photos/players/liazz/2025.png",
 		"game": "cs2",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -41597,7 +43356,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -41655,42 +43415,6 @@
 		}
 	},
 	{
-		"id": "lucky-2019-g2",
-		"playerId": "lucky",
-		"nick": "Lucky",
-		"realName": "Lucky",
-		"nationality": "FR",
-		"year": 2019,
-		"orgId": "g2",
-		"photo": "/photos/players/lucky/2019.jpg",
-		"game": "csgo",
-		"roles": [
-			"entry",
-			"lurker"
-		],
-		"primaryRole": "entry",
-		"roleProvenance": {
-			"kind": "inferred",
-			"source": "roster-assignment"
-		},
-		"dataRegime": "fallback",
-		"ratingProvenance": {
-			"kind": "curated-fallback",
-			"source": "StarLadder Berlin Major 2019 placement and TeamCard order",
-			"note": "Conservative fallback pending verified individual statistics and role transcription."
-		},
-		"curated": {
-			"ovr": 75,
-			"attributes": {},
-			"rationale": "Best placement-based fallback for G2 Esports in 2019, from StarLadder Berlin Major 2019; TeamCard slot supplies the provisional role."
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		}
-	},
-	{
 		"id": "lucky_danish-2021-astralis",
 		"playerId": "lucky_danish",
 		"nick": "Lucky",
@@ -41699,6 +43423,7 @@
 		"nationality": "DK",
 		"year": 2021,
 		"orgId": "astralis",
+		"photo": "/photos/players/lucky_danish/2021.png",
 		"game": "csgo",
 		"roles": [
 			"entry",
@@ -41727,8 +43452,43 @@
 			"majorWins": 0,
 			"majorMvps": 0,
 			"eventMvps": 0
+		}
+	},
+	{
+		"id": "lucky-2019-g2",
+		"playerId": "lucky",
+		"nick": "Lucky",
+		"realName": "Lucky",
+		"nationality": "FR",
+		"year": 2019,
+		"orgId": "g2",
+		"photo": "/photos/players/lucky/2019.jpg",
+		"game": "csgo",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
 		},
-		"photo": "/photos/players/lucky_danish/2021.png"
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "StarLadder Berlin Major 2019 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 75,
+			"attributes": {},
+			"rationale": "Best placement-based fallback for G2 Esports in 2019, from StarLadder Berlin Major 2019; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
 	},
 	{
 		"id": "lucky-2024-3dmax",
@@ -42174,7 +43934,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -42207,7 +43968,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -42657,6 +44419,44 @@
 		}
 	},
 	{
+		"id": "magisk-2026-gosh",
+		"playerId": "magisk",
+		"nick": "Magisk",
+		"realName": "Magisk",
+		"nationality": "DK",
+		"year": 2026,
+		"orgId": "gosh",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/9032/magisk?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1,
+			"ratingVersion": "2.0",
+			"kpr": 0.62,
+			"dpr": 0.62,
+			"adr": 69.9,
+			"kast": 72.6
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/magisk/2026.png"
+	},
+	{
 		"id": "magixx-2021-team-spirit",
 		"playerId": "magixx",
 		"nick": "magixx",
@@ -42891,6 +44691,42 @@
 		}
 	},
 	{
+		"id": "magnojez-2026-bb-team",
+		"playerId": "magnojez",
+		"nick": "Magnojez",
+		"realName": "Magnojez",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "bb-team",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 74,
+			"attributes": {},
+			"rationale": "Placement-based fallback for BB Team at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/magnojez/2026.png"
+	},
+	{
 		"id": "magnojez-2026-betboom-team",
 		"playerId": "magnojez",
 		"nick": "Magnojez",
@@ -42957,7 +44793,7 @@
 		"curated": {
 			"ovr": 79,
 			"attributes": {},
-			"rationale": "Placement-based fallback for LGB eSports at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for LGB eSports at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -43357,10 +45193,10 @@
 		"photo": "/photos/players/makazze/2025.png",
 		"game": "cs2",
 		"roles": [
-			"entry",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -43666,10 +45502,10 @@
 		"photo": "/photos/players/maniac/2014.jpg",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -44019,13 +45855,51 @@
 		"curated": {
 			"ovr": 72,
 			"attributes": {},
-			"rationale": "Placement-based fallback for FlipSid3 Tactics at ELEAGUE Major Boston 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for FlipSid3 Tactics at ELEAGUE Major Boston 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "martinez-2026-heroic",
+		"playerId": "martinez",
+		"nick": "Martinez",
+		"realName": "Martinez",
+		"nationality": "ES",
+		"year": 2026,
+		"orgId": "heroic",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/25055/martinez?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.05,
+			"ratingVersion": "2.0",
+			"kpr": 0.64,
+			"dpr": 0.7,
+			"adr": 77.2,
+			"kast": 73.7
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/martinez/2026.png"
 	},
 	{
 		"id": "mat-2025-vitality",
@@ -44042,7 +45916,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -44332,6 +46207,41 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "maxxkor-2026-dendele-cs",
+		"playerId": "maxxkor",
+		"nick": "maxxkor",
+		"realName": "maxxkor",
+		"nationality": "AR",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"game": "cs2",
+		"roles": [
+			"lurker"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 67,
+			"attributes": {},
+			"rationale": "Placement-based fallback for DENDELE CS at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/maxxkor/2026.png"
 	},
 	{
 		"id": "maxxkor-2026-sharks-esports",
@@ -44777,7 +46687,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -44880,10 +46791,10 @@
 		"photo": "/photos/players/mir/2018.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -45026,6 +46937,44 @@
 		}
 	},
 	{
+		"id": "mistem-2026-eternal-fire",
+		"playerId": "mistem",
+		"nick": "MisteM",
+		"realName": "MisteM",
+		"nationality": "ZA",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/16811/mistem?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.99,
+			"ratingVersion": "2.0",
+			"kpr": 0.62,
+			"dpr": 0.66,
+			"adr": 66.1,
+			"kast": 71.7
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/mistem/2026.png"
+	},
+	{
 		"id": "misutaaa-2021-vitality",
 		"playerId": "misutaaa",
 		"nick": "misutaaa",
@@ -45075,10 +47024,10 @@
 		"photo": "/photos/players/misutaaa/2022.png",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -45118,7 +47067,8 @@
 		],
 		"primaryRole": "lurker",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -45129,7 +47079,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -45693,7 +47643,8 @@
 		],
 		"primaryRole": "entry",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -45704,7 +47655,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for ESC Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for ESC Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -46130,6 +48081,42 @@
 		}
 	},
 	{
+		"id": "mzinho-2026-gosh",
+		"playerId": "mzinho",
+		"nick": "mzinho",
+		"realName": "mzinho",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "gosh",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 68,
+			"attributes": {},
+			"rationale": "Placement-based fallback for GOSH at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/mzinho/2026.png"
+	},
+	{
 		"id": "mzinho-2026-the-mongolz",
 		"playerId": "mzinho",
 		"nick": "mzinho",
@@ -46218,10 +48205,10 @@
 		"photo": "/photos/players/n0rb3r7/2022.png",
 		"game": "csgo",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -46557,10 +48544,10 @@
 		"photo": "/photos/players/n0thing/2019.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -47210,6 +49197,44 @@
 		}
 	},
 	{
+		"id": "nafany-2026-the-one",
+		"playerId": "nafany",
+		"nick": "nafany",
+		"realName": "nafany",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "the-one",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/16921/nafany?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.97,
+			"ratingVersion": "2.0",
+			"kpr": 0.63,
+			"dpr": 0.71,
+			"adr": 69.9,
+			"kast": 68.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/nafany/2026.png"
+	},
+	{
 		"id": "natosaphix-2021-copenhagen-flames",
 		"playerId": "natosaphix",
 		"nick": "NaToSaphiX",
@@ -47224,7 +49249,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -47812,6 +49838,44 @@
 		}
 	},
 	{
+		"id": "neityu-2026-faze",
+		"playerId": "neityu",
+		"nick": "Neityu",
+		"realName": "Neityu",
+		"nationality": "FR",
+		"year": 2026,
+		"orgId": "faze",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/21972/neityu?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.96,
+			"ratingVersion": "2.0",
+			"kpr": 0.59,
+			"dpr": 0.66,
+			"adr": 67.3,
+			"kast": 72
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/neityu/2026.png"
+	},
+	{
 		"id": "nekiz-2021-pain-gaming",
 		"playerId": "nekiz",
 		"nick": "NEKIZ",
@@ -47966,6 +50030,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "nemanha-2026-wildcard",
+		"playerId": "nemanha",
+		"nick": "nEMANHA",
+		"realName": "nEMANHA",
+		"nationality": "RS",
+		"year": 2026,
+		"orgId": "wildcard",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/8311/nemanha?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.07,
+			"ratingVersion": "2.0",
+			"kpr": 0.67,
+			"dpr": 0.7,
+			"adr": 80,
+			"kast": 70.9
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/nemanha/2026.png"
 	},
 	{
 		"id": "neo-2013-universal-soldiers",
@@ -48203,10 +50305,10 @@
 		"photo": "/photos/players/neo/2019.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -49105,7 +51207,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Copenhagen Wolves at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Copenhagen Wolves at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -49141,7 +51243,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Copenhagen Wolves at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Copenhagen Wolves at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -49501,6 +51603,84 @@
 		}
 	},
 	{
+		"id": "niko_danish-2018-north",
+		"playerId": "niko_danish",
+		"nick": "niko",
+		"realName": "niko",
+		"nationality": "DK",
+		"year": 2018,
+		"orgId": "north",
+		"photo": "/photos/players/niko_danish/2018.png",
+		"game": "csgo",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/10264/niko?startDate=2018-01-01&endDate=2018-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.04,
+			"ratingVersion": "2.0",
+			"kpr": 0.66,
+			"dpr": 0.65,
+			"adr": 73,
+			"kast": 71.5,
+			"impact": 0.96
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
+		"id": "niko_danish-2023-og",
+		"playerId": "niko_danish",
+		"nick": "niko",
+		"realName": "niko",
+		"nationality": "DK",
+		"year": 2023,
+		"orgId": "og",
+		"photo": "/photos/players/niko_danish/2023.png",
+		"game": "csgo",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/10264/niko?startDate=2023-01-01&endDate=2023-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.92,
+			"ratingVersion": "2.0",
+			"kpr": 0.57,
+			"dpr": 0.66,
+			"adr": 63.1,
+			"kast": 68.9,
+			"impact": 0.83
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		}
+	},
+	{
 		"id": "niko-2015-mouz",
 		"playerId": "niko",
 		"nick": "NiKo",
@@ -49693,45 +51873,6 @@
 		}
 	},
 	{
-		"id": "niko_danish-2018-north",
-		"playerId": "niko_danish",
-		"nick": "niko",
-		"realName": "niko",
-		"nationality": "DK",
-		"year": 2018,
-		"orgId": "north",
-		"game": "csgo",
-		"roles": [
-			"entry",
-			"lurker"
-		],
-		"primaryRole": "entry",
-		"roleProvenance": {
-			"kind": "inferred",
-			"source": "roster-assignment"
-		},
-		"dataRegime": "full",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/10264/niko?startDate=2018-01-01&endDate=2018-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 1.04,
-			"ratingVersion": "2.0",
-			"kpr": 0.66,
-			"dpr": 0.65,
-			"adr": 73,
-			"kast": 71.5,
-			"impact": 0.96
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/niko_danish/2018.png"
-	},
-	{
 		"id": "niko-2019-faze",
 		"playerId": "niko",
 		"nick": "NiKo",
@@ -49888,45 +52029,6 @@
 		}
 	},
 	{
-		"id": "niko_danish-2023-og",
-		"playerId": "niko_danish",
-		"nick": "niko",
-		"realName": "niko",
-		"nationality": "DK",
-		"year": 2023,
-		"orgId": "og",
-		"game": "csgo",
-		"roles": [
-			"entry",
-			"lurker"
-		],
-		"primaryRole": "entry",
-		"roleProvenance": {
-			"kind": "inferred",
-			"source": "roster-assignment"
-		},
-		"dataRegime": "full",
-		"ratingProvenance": {
-			"kind": "verified-stats",
-			"source": "https://www.hltv.org/stats/players/10264/niko?startDate=2023-01-01&endDate=2023-12-31&matchType=Lan"
-		},
-		"stats": {
-			"rating": 0.92,
-			"ratingVersion": "2.0",
-			"kpr": 0.57,
-			"dpr": 0.66,
-			"adr": 63.1,
-			"kast": 68.9,
-			"impact": 0.83
-		},
-		"accolades": {
-			"majorWins": 0,
-			"majorMvps": 0,
-			"eventMvps": 0
-		},
-		"photo": "/photos/players/niko_danish/2023.png"
-	},
-	{
 		"id": "niko-2024-g2",
 		"playerId": "niko",
 		"nick": "NiKo",
@@ -50044,6 +52146,44 @@
 		}
 	},
 	{
+		"id": "nikodeon-2026-mouz",
+		"playerId": "nikodeon",
+		"nick": "Nikodeon",
+		"realName": "Nikodeon",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "mouz",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/25255/nikodeon?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.13,
+			"ratingVersion": "2.0",
+			"kpr": 0.72,
+			"dpr": 0.69,
+			"adr": 77.3,
+			"kast": 71.2
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/nikodeon/2026.png"
+	},
+	{
 		"id": "nilo-2025-heroic",
 		"playerId": "nilo",
 		"nick": "nilo",
@@ -50132,10 +52272,10 @@
 		"photo": "/photos/players/nin9/2022.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -50198,6 +52338,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "nin9-2026-the-mongolz",
+		"playerId": "nin9",
+		"nick": "nin9",
+		"realName": "nin9",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "the-mongolz",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/15072/nin9?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.04,
+			"ratingVersion": "2.0",
+			"kpr": 0.67,
+			"dpr": 0.64,
+			"adr": 73,
+			"kast": 70.6
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/nin9/2026.png"
 	},
 	{
 		"id": "nitr0-2014-team-ibuypower",
@@ -50853,6 +53031,44 @@
 		}
 	},
 	{
+		"id": "noway-2026-imperial-esports",
+		"playerId": "noway",
+		"nick": "noway",
+		"realName": "noway",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "imperial-esports",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22564/noway?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.05,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.66,
+			"adr": 71.4,
+			"kast": 74.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/noway/2026.png"
+	},
+	{
 		"id": "npl-2023-navi",
 		"playerId": "npl",
 		"nick": "npl",
@@ -50980,10 +53196,10 @@
 		"photo": "/photos/players/nqz/2022.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -51087,6 +53303,42 @@
 		}
 	},
 	{
+		"id": "nqz-2026-mibr",
+		"playerId": "nqz",
+		"nick": "nqz",
+		"realName": "nqz",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "mibr",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 70,
+			"attributes": {},
+			"rationale": "Placement-based fallback for MIBR at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/nqz/2026.png"
+	},
+	{
 		"id": "nqz-2026-pain-gaming",
 		"playerId": "nqz",
 		"nick": "nqz",
@@ -51124,6 +53376,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "nucleonz-2026-team-falcons",
+		"playerId": "nucleonz",
+		"nick": "Nucleonz",
+		"realName": "Nucleonz",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "team-falcons",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/25432/nucleonz?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.96,
+			"ratingVersion": "2.0",
+			"kpr": 0.63,
+			"dpr": 0.72,
+			"adr": 71.4,
+			"kast": 68.5
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/nucleonz/2026.png"
 	},
 	{
 		"id": "nukkye-2019-hellraisers",
@@ -51309,7 +53599,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for LGB eSports at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for LGB eSports at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -51381,7 +53671,7 @@
 		"curated": {
 			"ovr": 81,
 			"attributes": {},
-			"rationale": "Placement-based fallback for LGB eSports at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for LGB eSports at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -51995,7 +54285,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Sharks Esports at PGL Major Stockholm 2021; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Sharks Esports at PGL Major Stockholm 2021; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -53051,7 +55341,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Liquid at ELEAGUE Major Atlanta 2017; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Liquid at ELEAGUE Major Atlanta 2017; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -53407,6 +55697,44 @@
 		}
 	},
 	{
+		"id": "poiii-2026-100-thieves",
+		"playerId": "poiii",
+		"nick": "poiii",
+		"realName": "poiii",
+		"nationality": "SE",
+		"year": 2026,
+		"orgId": "100-thieves",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/23397/poiii?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.18,
+			"ratingVersion": "2.0",
+			"kpr": 0.76,
+			"dpr": 0.64,
+			"adr": 80.8,
+			"kast": 75.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/poiii/2026.png"
+	},
+	{
 		"id": "polly-2014-london-conspiracy",
 		"playerId": "polly",
 		"nick": "Polly",
@@ -53597,6 +55925,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "pr-2026-mouz",
+		"playerId": "pr",
+		"nick": "PR",
+		"realName": "PR",
+		"nationality": "CZ",
+		"year": 2026,
+		"orgId": "mouz",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 72,
+			"attributes": {},
+			"rationale": "Placement-based fallback for MOUZ at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/pr/2026.png"
 	},
 	{
 		"id": "prb-2014-london-conspiracy",
@@ -53871,7 +56235,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -53943,7 +56308,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -54269,6 +56635,44 @@
 		}
 	},
 	{
+		"id": "r1nkle-2026-g2",
+		"playerId": "r1nkle",
+		"nick": "r1nkle",
+		"realName": "r1nkle",
+		"nationality": "UA",
+		"year": 2026,
+		"orgId": "g2",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20425/r1nkle?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.01,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.61,
+			"adr": 68.2,
+			"kast": 71.9
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/r1nkle/2026.png"
+	},
+	{
 		"id": "r3salt-2023-forze-esports",
 		"playerId": "r3salt",
 		"nick": "r3salt",
@@ -54335,7 +56739,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for n!faculty at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for n!faculty at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -54371,7 +56775,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for 3DMAX at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for 3DMAX at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -54394,7 +56798,8 @@
 		],
 		"primaryRole": "entry",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -54405,7 +56810,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Bravado Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -54881,10 +57286,10 @@
 		"photo": "/photos/players/rain/2025.png",
 		"game": "cs2",
 		"roles": [
-			"lurker",
-			"entry"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -54908,6 +57313,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "rain-2026-100-thieves",
+		"playerId": "rain",
+		"nick": "rain",
+		"realName": "rain",
+		"nationality": "NO",
+		"year": 2026,
+		"orgId": "100-thieves",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/8183/rain?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.07,
+			"ratingVersion": "2.0",
+			"kpr": 0.66,
+			"dpr": 0.65,
+			"adr": 73.8,
+			"kast": 73.8
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/rain/2026.png"
 	},
 	{
 		"id": "rainwaker-2026-monte",
@@ -54963,7 +57406,8 @@
 		],
 		"primaryRole": "lurker",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -54974,7 +57418,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for ESC Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for ESC Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -55129,6 +57573,41 @@
 		}
 	},
 	{
+		"id": "rdnzao-2026-dendele-cs",
+		"playerId": "rdnzao",
+		"nick": "rdnzao",
+		"realName": "rdnzao",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "dendele-cs",
+		"game": "cs2",
+		"roles": [
+			"awp"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 70,
+			"attributes": {},
+			"rationale": "Placement-based fallback for DENDELE CS at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/rdnzao/2026.png"
+	},
+	{
 		"id": "rdnzao-2026-sharks-esports",
 		"playerId": "rdnzao",
 		"nick": "rdnzao",
@@ -55195,7 +57674,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Sharks Esports at PGL Major Stockholm 2021; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Sharks Esports at PGL Major Stockholm 2021; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -55241,6 +57720,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "reck-2026-wildcard",
+		"playerId": "reck",
+		"nick": "reck",
+		"realName": "reck",
+		"nationality": "US",
+		"year": 2026,
+		"orgId": "wildcard",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/17378/reck?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.05,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.64,
+			"adr": 69.3,
+			"kast": 71.5
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/reck/2026.png"
 	},
 	{
 		"id": "refrezh-2021-heroic",
@@ -55397,6 +57914,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "regali-2026-eternal-fire",
+		"playerId": "regali",
+		"nick": "regali",
+		"realName": "regali",
+		"nationality": "RO",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20123/regali?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.08,
+			"ratingVersion": "2.0",
+			"kpr": 0.69,
+			"dpr": 0.57,
+			"adr": 69.3,
+			"kast": 73.1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/regali/2026.png"
 	},
 	{
 		"id": "reltuc-2015-counter-logic-gaming",
@@ -56068,7 +58623,8 @@
 		],
 		"primaryRole": "igl",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -56079,7 +58635,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -56102,7 +58658,8 @@
 		],
 		"primaryRole": "awp",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -56113,7 +58670,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Wolf at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -56188,13 +58745,51 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "robo-2026-nemiga-gaming",
+		"playerId": "robo",
+		"nick": "robo",
+		"realName": "robo",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "nemiga-gaming",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22864/robo?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 0.96,
+			"ratingVersion": "2.0",
+			"kpr": 0.63,
+			"dpr": 0.7,
+			"adr": 73.7,
+			"kast": 70.1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/robo/2026.png"
 	},
 	{
 		"id": "roej-2021-copenhagen-flames",
@@ -56742,6 +59337,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "roux-2026-chinggis-warriors",
+		"playerId": "roux",
+		"nick": "ROUX",
+		"realName": "ROUX",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "chinggis-warriors",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/19229/roux?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.03,
+			"ratingVersion": "2.0",
+			"kpr": 0.66,
+			"dpr": 0.7,
+			"adr": 71.8,
+			"kast": 69.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/roux/2026.png"
 	},
 	{
 		"id": "rox-2022-9z-team",
@@ -57451,7 +60084,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -57480,10 +60114,10 @@
 		"photo": "/photos/players/s1mple/2014.png",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"awp"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -57855,6 +60489,44 @@
 		}
 	},
 	{
+		"id": "s1mple-2026-gosh",
+		"playerId": "s1mple",
+		"nick": "s1mple",
+		"realName": "s1mple",
+		"nationality": "UA",
+		"year": 2026,
+		"orgId": "gosh",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/7998/s1mple?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.16,
+			"ratingVersion": "2.0",
+			"kpr": 0.76,
+			"dpr": 0.6,
+			"adr": 78,
+			"kast": 74.5
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/s1mple/2026.png"
+	},
+	{
 		"id": "s1n-2022-big",
 		"playerId": "s1n",
 		"nick": "s1n",
@@ -58050,6 +60722,42 @@
 		}
 	},
 	{
+		"id": "s1ren-2026-bb-team",
+		"playerId": "s1ren",
+		"nick": "s1ren",
+		"realName": "s1ren",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "bb-team",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 73,
+			"attributes": {},
+			"rationale": "Placement-based fallback for BB Team at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/s1ren/2026.png"
+	},
+	{
 		"id": "s1ren-2026-betboom-team",
 		"playerId": "s1ren",
 		"nick": "s1ren",
@@ -58165,6 +60873,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "saadzin-2026-imperial-esports",
+		"playerId": "saadzin",
+		"nick": "saadzin",
+		"realName": "saadzin",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "imperial-esports",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 69,
+			"attributes": {},
+			"rationale": "Placement-based fallback for Imperial Esports at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/saadzin/2026.png"
 	},
 	{
 		"id": "saadzin-2026-legacy",
@@ -58545,7 +61289,7 @@
 		"curated": {
 			"ovr": 85,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Fnatic at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Fnatic at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -58581,7 +61325,7 @@
 		"curated": {
 			"ovr": 78,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Fnatic at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Fnatic at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -59103,7 +61847,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Misfits Gaming at ELEAGUE Major Boston 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Misfits Gaming at ELEAGUE Major Boston 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -59676,6 +62420,44 @@
 		}
 	},
 	{
+		"id": "senzu-2026-gosh",
+		"playerId": "senzu",
+		"nick": "Senzu",
+		"realName": "Senzu",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "gosh",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20903/senzu?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.21,
+			"ratingVersion": "2.0",
+			"kpr": 0.77,
+			"dpr": 0.64,
+			"adr": 83.3,
+			"kast": 74.7
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/senzu/2026.png"
+	},
+	{
 		"id": "sergej-2019-ence",
 		"playerId": "sergej",
 		"nick": "sergej",
@@ -59814,7 +62596,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Cloud9 at ESL One: Katowice 2015; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Cloud9 at ESL One: Katowice 2015; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -60259,10 +63041,10 @@
 		"photo": "/photos/players/shara/2016.jpg",
 		"game": "csgo",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -60481,10 +63263,10 @@
 		"photo": "/photos/players/shox/2015.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"igl"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -61054,10 +63836,10 @@
 		"photo": "/photos/players/sico/2019.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -61317,6 +64099,44 @@
 		}
 	},
 	{
+		"id": "sirah-2026-100-thieves",
+		"playerId": "sirah",
+		"nick": "sirah",
+		"realName": "sirah",
+		"nationality": "DK",
+		"year": 2026,
+		"orgId": "100-thieves",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22695/sirah?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.09,
+			"ratingVersion": "2.0",
+			"kpr": 0.69,
+			"dpr": 0.61,
+			"adr": 72.5,
+			"kast": 73.8
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/sirah/2026.png"
+	},
+	{
 		"id": "siuhy-2022-team-gamerlegion",
 		"playerId": "siuhy",
 		"nick": "siuhy",
@@ -61473,6 +64293,42 @@
 		}
 	},
 	{
+		"id": "siuhy-2026-astralis",
+		"playerId": "siuhy",
+		"nick": "siuhy",
+		"realName": "siuhy",
+		"nationality": "PL",
+		"year": 2026,
+		"orgId": "astralis",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 73,
+			"attributes": {},
+			"rationale": "Placement-based fallback for Astralis at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/siuhy/2026.png"
+	},
+	{
 		"id": "siuhy-2026-liquid",
 		"playerId": "siuhy",
 		"nick": "siuhy",
@@ -61522,10 +64378,10 @@
 		"photo": "/photos/players/sixer/2017.png",
 		"game": "csgo",
 		"roles": [
-			"awp",
+			"lurker",
 			"entry"
 		],
-		"primaryRole": "awp",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -61785,6 +64641,44 @@
 		}
 	},
 	{
+		"id": "sjuush-2026-nip",
+		"playerId": "sjuush",
+		"nick": "sjuush",
+		"realName": "sjuush",
+		"nationality": "DK",
+		"year": 2026,
+		"orgId": "nip",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/14148/sjuush?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.01,
+			"ratingVersion": "2.0",
+			"kpr": 0.64,
+			"dpr": 0.65,
+			"adr": 69,
+			"kast": 70.9
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/sjuush/2026.png"
+	},
+	{
 		"id": "sk0r-2022-ihc-esports",
 		"playerId": "sk0r",
 		"nick": "sk0R",
@@ -61900,6 +64794,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "sk0r-2026-chinggis-warriors",
+		"playerId": "sk0r",
+		"nick": "sk0R",
+		"realName": "sk0R",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "chinggis-warriors",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/18638/sk0r?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.11,
+			"ratingVersion": "2.0",
+			"kpr": 0.74,
+			"dpr": 0.66,
+			"adr": 80.9,
+			"kast": 71.9
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/sk0r/2026.png"
 	},
 	{
 		"id": "skadoodle-2013-team-ibuypower",
@@ -62215,10 +65147,10 @@
 		"photo": "/photos/players/skullz/2025.png",
 		"game": "cs2",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -62392,6 +65324,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "slaxejezzz-2026-pvision",
+		"playerId": "slaxejezzz",
+		"nick": "slaxejezzz",
+		"realName": "slaxejezzz",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "pvision",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/24807/slaxejezzz?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.07,
+			"ratingVersion": "2.0",
+			"kpr": 0.64,
+			"dpr": 0.64,
+			"adr": 71.7,
+			"kast": 72
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/slaxejezzz/2026.png"
 	},
 	{
 		"id": "slaxz-2022-sprout",
@@ -62904,7 +65874,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for G2 Esports at ELEAGUE Major Atlanta 2017; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for G2 Esports at ELEAGUE Major Atlanta 2017; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -62962,10 +65932,10 @@
 		"photo": "/photos/players/smooya/2018.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
+			"awp",
 			"entry"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -63616,10 +66586,10 @@
 		"photo": "/photos/players/snax/2025.png",
 		"game": "cs2",
 		"roles": [
-			"igl",
-			"support"
+			"support",
+			"igl"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -63694,10 +66664,10 @@
 		"photo": "/photos/players/snow/2024.png",
 		"game": "cs2",
 		"roles": [
-			"lurker",
-			"entry"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -63815,7 +66785,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -63826,7 +66797,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -64053,7 +67024,7 @@
 		"curated": {
 			"ovr": 70,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Spirit at FACEIT Major: London 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Spirit at FACEIT Major: London 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -64089,7 +67060,7 @@
 		"curated": {
 			"ovr": 70,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team Spirit at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team Spirit at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -64147,10 +67118,10 @@
 		"photo": "/photos/players/sonic/2025.png",
 		"game": "cs2",
 		"roles": [
-			"awp",
-			"entry"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "awp",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -64291,6 +67262,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "soulfly-2026-eternal-fire",
+		"playerId": "soulfly",
+		"nick": "soulfly",
+		"realName": "soulfly",
+		"nationality": "TR",
+		"year": 2026,
+		"orgId": "eternal-fire",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 69,
+			"attributes": {},
+			"rationale": "Placement-based fallback for Eternal Fire at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/soulfly/2026.png"
 	},
 	{
 		"id": "spaze-2016-gambit-gaming",
@@ -64524,10 +67531,10 @@
 		"photo": "/photos/players/spiidi/2017.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -64918,7 +67925,8 @@
 		],
 		"primaryRole": "igl",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -64929,7 +67937,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vox Eminor at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -65577,7 +68585,7 @@
 		"curated": {
 			"ovr": 79,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Natus Vincere at ESL One: Katowice 2015; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Natus Vincere at ESL One: Katowice 2015; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -65820,6 +68828,44 @@
 		}
 	},
 	{
+		"id": "stavn-2026-nip",
+		"playerId": "stavn",
+		"nick": "stavn",
+		"realName": "stavn",
+		"nationality": "DK",
+		"year": 2026,
+		"orgId": "nip",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/10994/stavn?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.11,
+			"ratingVersion": "2.0",
+			"kpr": 0.72,
+			"dpr": 0.59,
+			"adr": 73.7,
+			"kast": 74
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/stavn/2026.png"
+	},
+	{
 		"id": "stavros-2014-planetkey-dynamics",
 		"playerId": "stavros",
 		"nick": "stavros",
@@ -65864,10 +68910,10 @@
 		"photo": "/photos/players/steel_joshua_nissan/2014.png",
 		"game": "csgo",
 		"roles": [
-			"igl",
-			"support"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "igl",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -65881,7 +68927,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Team iBUYPOWER at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Team iBUYPOWER at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -66128,10 +69174,10 @@
 		"photo": "/photos/players/stewie2k/2018.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -67123,6 +70169,42 @@
 		}
 	},
 	{
+		"id": "sunpayus-2026-fut-esports",
+		"playerId": "sunpayus",
+		"nick": "SunPayus",
+		"realName": "SunPayus",
+		"nationality": "ES",
+		"year": 2026,
+		"orgId": "fut-esports",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 75,
+			"attributes": {},
+			"rationale": "Placement-based fallback for FUT Esports at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/sunpayus/2026.png"
+	},
+	{
 		"id": "sunpayus-2026-g2",
 		"playerId": "sunpayus",
 		"nick": "SunPayus",
@@ -67400,10 +70482,10 @@
 		"photo": "/photos/players/swag/2014.png",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -67508,7 +70590,7 @@
 		"playerId": "sydox",
 		"nick": "SYDOX",
 		"realName": "SYDOX",
-		"nationality": "ZZ",
+		"nationality": "PT",
 		"year": 2024,
 		"orgId": "saw",
 		"photo": "/photos/players/sydox/2024.png",
@@ -67518,7 +70600,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -67535,6 +70618,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "syph0-2026-nemiga-gaming",
+		"playerId": "syph0",
+		"nick": "SYPH0",
+		"realName": "SYPH0",
+		"nationality": "KZ",
+		"year": 2026,
+		"orgId": "nemiga-gaming",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/23319/syph0?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.17,
+			"ratingVersion": "2.0",
+			"kpr": 0.72,
+			"dpr": 0.66,
+			"adr": 78.3,
+			"kast": 72.5
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/syph0/2026.png"
 	},
 	{
 		"id": "syrson-2021-big",
@@ -67680,7 +70801,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for ESC Gaming at DreamHack Winter 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for ESC Gaming at DreamHack Winter 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -68363,7 +71484,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -68396,7 +71518,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -69054,7 +72177,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for IHC Esports at PGL Major Antwerp 2022; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for IHC Esports at PGL Major Antwerp 2022; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -69090,7 +72213,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for The MongolZ at BLAST.tv Paris Major 2023; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for The MongolZ at BLAST.tv Paris Major 2023; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -69126,7 +72249,7 @@
 		"curated": {
 			"ovr": 79,
 			"attributes": {},
-			"rationale": "Best placement-based fallback for The MongolZ in 2024, from Perfect World Shanghai&nbsp;Major&nbsp;2024; TeamCard slot supplies the provisional role."
+			"rationale": "Best placement-based fallback for The MongolZ in 2024, from Perfect World Shanghai&nbsp;Major&nbsp;2024; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -69162,7 +72285,7 @@
 		"curated": {
 			"ovr": 83,
 			"attributes": {},
-			"rationale": "Placement-based fallback for The MongolZ at BLAST.tv Austin Major 2025; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for The MongolZ at BLAST.tv Austin Major 2025; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -69198,7 +72321,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for The MongolZ at Intel Extreme Masters Cologne Major 2026; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for The MongolZ at Intel Extreme Masters Cologne Major 2026; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -69566,7 +72689,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -69634,10 +72758,10 @@
 		"photo": "/photos/players/threat/2016.jpg",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"entry",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -69651,7 +72775,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Ninjas in Pyjamas at MLG Major Championship: Columbus 2016; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Ninjas in Pyjamas at MLG Major Championship: Columbus 2016; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -69699,6 +72823,44 @@
 		}
 	},
 	{
+		"id": "tikuak-2026-chinggis-warriors",
+		"playerId": "tikuak",
+		"nick": "tikuak",
+		"realName": "tikuak",
+		"nationality": "MN",
+		"year": 2026,
+		"orgId": "chinggis-warriors",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/25510/tikuak?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.09,
+			"ratingVersion": "2.0",
+			"kpr": 0.71,
+			"dpr": 0.68,
+			"adr": 75.9,
+			"kast": 73.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/tikuak/2026.png"
+	},
+	{
 		"id": "timothy-2025-the-huns-esports",
 		"playerId": "timothy",
 		"nick": "Timothy",
@@ -69712,7 +72874,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -69758,7 +72921,7 @@
 		"curated": {
 			"ovr": 75,
 			"attributes": {},
-			"rationale": "Placement-based fallback for mousesports at ESL Major Series One Katowice 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for mousesports at ESL Major Series One Katowice 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -70079,6 +73242,44 @@
 		}
 	},
 	{
+		"id": "tomaszin-2026-mibr",
+		"playerId": "tomaszin",
+		"nick": "tomaszin",
+		"realName": "tomaszin",
+		"nationality": "AR",
+		"year": 2026,
+		"orgId": "mibr",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22570/tomaszin?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.13,
+			"ratingVersion": "2.0",
+			"kpr": 0.73,
+			"dpr": 0.67,
+			"adr": 81.1,
+			"kast": 74.9
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/tomaszin/2026.png"
+	},
+	{
 		"id": "tonyblack-2018-vega-squadron",
 		"playerId": "tonyblack",
 		"nick": "tonyblack",
@@ -70145,7 +73346,7 @@
 		"curated": {
 			"ovr": 70,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vega Squadron at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vega Squadron at Intel Extreme Masters XIII - Katowice Major 2019; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -70168,7 +73369,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -70179,7 +73381,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Best placement-based fallback for Vox Eminor in 2014, from ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Best placement-based fallback for Vox Eminor in 2014, from ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -70215,7 +73417,7 @@
 		"curated": {
 			"ovr": 73,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Vox Eminor at ESL One: Katowice 2015; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Vox Eminor at ESL One: Katowice 2015; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -70643,6 +73845,44 @@
 		}
 	},
 	{
+		"id": "try-2026-legacy",
+		"playerId": "try",
+		"nick": "try",
+		"realName": "try",
+		"nationality": "AR",
+		"year": 2026,
+		"orgId": "legacy",
+		"game": "cs2",
+		"roles": [
+			"support",
+			"lurker"
+		],
+		"primaryRole": "support",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/19869/try?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.1,
+			"ratingVersion": "2.0",
+			"kpr": 0.73,
+			"dpr": 0.61,
+			"adr": 73.5,
+			"kast": 74.1
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/try/2026.png"
+	},
+	{
 		"id": "tuurtle-2022-mibr",
 		"playerId": "tuurtle",
 		"nick": "Tuurtle",
@@ -70797,10 +74037,10 @@
 		"photo": "/photos/players/twist/2017.png",
 		"game": "csgo",
 		"roles": [
-			"entry",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "entry",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -71177,6 +74417,44 @@
 		}
 	},
 	{
+		"id": "twistzz-2026-faze",
+		"playerId": "twistzz",
+		"nick": "Twistzz",
+		"realName": "Twistzz",
+		"nationality": "CA",
+		"year": 2026,
+		"orgId": "faze",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/10394/twistzz?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.14,
+			"ratingVersion": "2.0",
+			"kpr": 0.7,
+			"dpr": 0.65,
+			"adr": 76.8,
+			"kast": 73.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/twistzz/2026.png"
+	},
+	{
 		"id": "ub1que-2014-dat-team",
 		"playerId": "ub1que",
 		"nick": "ub1que",
@@ -71187,10 +74465,10 @@
 		"photo": "/photos/players/ub1que/2014.png",
 		"game": "csgo",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -71204,7 +74482,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -71357,7 +74635,7 @@
 		"curated": {
 			"ovr": 74,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Xapso at DreamHack Winter 2013; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -71449,10 +74727,10 @@
 		"photo": "/photos/players/uzzziii/2013.jpg",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -71538,7 +74816,7 @@
 		"curated": {
 			"ovr": 72,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Fluxo at BLAST.tv Paris Major 2023; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Fluxo at BLAST.tv Paris Major 2023; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -71574,7 +74852,7 @@
 		"curated": {
 			"ovr": 70,
 			"attributes": {},
-			"rationale": "Placement-based fallback for paiN Gaming at Intel Extreme Masters Cologne Major 2026; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for paiN Gaming at Intel Extreme Masters Cologne Major 2026; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -71671,10 +74949,10 @@
 		"photo": "/photos/players/valde/2022.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -72207,6 +75485,44 @@
 		}
 	},
 	{
+		"id": "vini-2026-imperial-esports",
+		"playerId": "vini",
+		"nick": "VINI",
+		"realName": "VINI",
+		"nationality": "BR",
+		"year": 2026,
+		"orgId": "imperial-esports",
+		"game": "cs2",
+		"roles": [
+			"igl",
+			"support"
+		],
+		"primaryRole": "igl",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/12822/vini?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.06,
+			"ratingVersion": "2.0",
+			"kpr": 0.65,
+			"dpr": 0.66,
+			"adr": 73.7,
+			"kast": 71.8
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/vini/2026.png"
+	},
+	{
 		"id": "viz-2022-evil-geniuses",
 		"playerId": "viz",
 		"nick": "viz",
@@ -72646,10 +75962,10 @@
 		"photo": "/photos/players/waylander/2017.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -72685,10 +76001,10 @@
 		"photo": "/photos/players/waylander/2018.png",
 		"game": "csgo",
 		"roles": [
-			"support",
+			"entry",
 			"lurker"
 		],
-		"primaryRole": "support",
+		"primaryRole": "entry",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -72702,7 +76018,7 @@
 		"curated": {
 			"ovr": 71,
 			"attributes": {},
-			"rationale": "Placement-based fallback for FlipSid3 Tactics at ELEAGUE Major Boston 2018; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for FlipSid3 Tactics at ELEAGUE Major Boston 2018; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -72721,10 +76037,10 @@
 		"photo": "/photos/players/waylander/2019.png",
 		"game": "csgo",
 		"roles": [
-			"lurker",
-			"entry"
+			"support",
+			"lurker"
 		],
-		"primaryRole": "lurker",
+		"primaryRole": "support",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -73089,7 +76405,7 @@
 		"curated": {
 			"ovr": 76,
 			"attributes": {},
-			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for dAT Team at ESL One: Cologne 2014; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -73680,6 +76996,44 @@
 		}
 	},
 	{
+		"id": "xant3r-2026-nemiga-gaming",
+		"playerId": "xant3r",
+		"nick": "Xant3r",
+		"realName": "Xant3r",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "nemiga-gaming",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/20387/xant3r?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.03,
+			"ratingVersion": "2.0",
+			"kpr": 0.62,
+			"dpr": 0.66,
+			"adr": 69.6,
+			"kast": 69.3
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/xant3r/2026.png"
+	},
+	{
 		"id": "xantares-2018-space-soldiers",
 		"playerId": "xantares",
 		"nick": "XANTARES",
@@ -74024,6 +77378,44 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "xeedo-2026-the-one",
+		"playerId": "xeedo",
+		"nick": "xeedo",
+		"realName": "xeedo",
+		"nationality": "ZZ",
+		"year": 2026,
+		"orgId": "the-one",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/22886/xeedo?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.14,
+			"ratingVersion": "2.0",
+			"kpr": 0.74,
+			"dpr": 0.68,
+			"adr": 78.2,
+			"kast": 72.8
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/xeedo/2026.png"
 	},
 	{
 		"id": "xelex-2025-mouz",
@@ -74450,6 +77842,42 @@
 		}
 	},
 	{
+		"id": "xfl0ud-2026-fut-esports",
+		"playerId": "xfl0ud",
+		"nick": "xfl0ud",
+		"realName": "xfl0ud",
+		"nationality": "TR",
+		"year": 2026,
+		"orgId": "fut-esports",
+		"game": "cs2",
+		"roles": [
+			"lurker",
+			"entry"
+		],
+		"primaryRole": "lurker",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 76,
+			"attributes": {},
+			"rationale": "Placement-based fallback for FUT Esports at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/xfl0ud/2026.png"
+	},
+	{
 		"id": "xfl0ud-2026-heroic",
 		"playerId": "xfl0ud",
 		"nick": "xfl0ud",
@@ -74565,6 +77993,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "xielo-2026-pvision",
+		"playerId": "xielo",
+		"nick": "xiELO",
+		"realName": "xiELO",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "pvision",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 72,
+			"attributes": {},
+			"rationale": "Placement-based fallback for PVISION at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/xielo/2026.png"
 	},
 	{
 		"id": "xizt-2013-nip",
@@ -74832,6 +78296,44 @@
 		}
 	},
 	{
+		"id": "xkacpersky-2026-nip",
+		"playerId": "xkacpersky",
+		"nick": "xKacpersky",
+		"realName": "xKacpersky",
+		"nationality": "PL",
+		"year": 2026,
+		"orgId": "nip",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "full",
+		"ratingProvenance": {
+			"kind": "verified-stats",
+			"source": "https://www.hltv.org/stats/players/23372/xkacpersky?startDate=2026-01-01&endDate=2026-12-31&matchType=Lan"
+		},
+		"stats": {
+			"rating": 1.11,
+			"ratingVersion": "2.0",
+			"kpr": 0.71,
+			"dpr": 0.7,
+			"adr": 81.9,
+			"kast": 72.4
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/xkacpersky/2026.png"
+	},
+	{
 		"id": "xms-2018-team-envy",
 		"playerId": "xms",
 		"nick": "xms",
@@ -74881,10 +78383,10 @@
 		"photo": "/photos/players/xotic/2025.png",
 		"game": "cs2",
 		"roles": [
-			"support",
-			"lurker"
+			"awp",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "awp",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -75489,10 +78991,10 @@
 		"photo": "/photos/players/yekindar/2022.png",
 		"game": "csgo",
 		"roles": [
-			"support",
-			"lurker"
+			"lurker",
+			"entry"
 		],
-		"primaryRole": "support",
+		"primaryRole": "lurker",
 		"roleProvenance": {
 			"kind": "inferred",
 			"source": "roster-assignment"
@@ -76398,7 +79900,7 @@
 		"curated": {
 			"ovr": 69,
 			"attributes": {},
-			"rationale": "Placement-based fallback for TYLOO at Intel Extreme Masters Cologne Major 2026; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for TYLOO at Intel Extreme Masters Cologne Major 2026; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -77072,7 +80574,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -77105,7 +80608,8 @@
 		],
 		"primaryRole": "support",
 		"roleProvenance": {
-			"kind": "teamcard-slot"
+			"kind": "teamcard-slot",
+			"source": "TeamCard listing order"
 		},
 		"dataRegime": "fallback",
 		"ratingProvenance": {
@@ -77358,6 +80862,42 @@
 		}
 	},
 	{
+		"id": "zorte-2026-bb-team",
+		"playerId": "zorte",
+		"nick": "zorte",
+		"realName": "zorte",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "bb-team",
+		"game": "cs2",
+		"roles": [
+			"awp",
+			"entry"
+		],
+		"primaryRole": "awp",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 75,
+			"attributes": {},
+			"rationale": "Placement-based fallback for BB Team at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/zorte/2026.png"
+	},
+	{
 		"id": "zorte-2026-betboom-team",
 		"playerId": "zorte",
 		"nick": "zorte",
@@ -77424,7 +80964,7 @@
 		"curated": {
 			"ovr": 77,
 			"attributes": {},
-			"rationale": "Placement-based fallback for Keyd Stars at ESL One: Katowice 2015; TeamCard slot supplies the provisional role."
+			"rationale": "Placement-based fallback for Keyd Stars at ESL One: Katowice 2015; TeamCard slot is only a weak role prior."
 		},
 		"accolades": {
 			"majorWins": 0,
@@ -77665,6 +81205,42 @@
 			"majorMvps": 0,
 			"eventMvps": 0
 		}
+	},
+	{
+		"id": "zweih-2026-pvision",
+		"playerId": "zweih",
+		"nick": "zweih",
+		"realName": "zweih",
+		"nationality": "RU",
+		"year": 2026,
+		"orgId": "pvision",
+		"game": "cs2",
+		"roles": [
+			"entry",
+			"lurker"
+		],
+		"primaryRole": "entry",
+		"roleProvenance": {
+			"kind": "inferred",
+			"source": "roster-assignment"
+		},
+		"dataRegime": "fallback",
+		"ratingProvenance": {
+			"kind": "curated-fallback",
+			"source": "PGL Major Singapore 2026 placement and TeamCard order",
+			"note": "Conservative fallback pending verified individual statistics and role transcription."
+		},
+		"curated": {
+			"ovr": 71,
+			"attributes": {},
+			"rationale": "Placement-based fallback for PVISION at PGL Major Singapore 2026; TeamCard slot is only a weak role prior."
+		},
+		"accolades": {
+			"majorWins": 0,
+			"majorMvps": 0,
+			"eventMvps": 0
+		},
+		"photo": "/photos/players/zweih/2026.png"
 	},
 	{
 		"id": "zyphon-2021-copenhagen-flames",

@@ -140,10 +140,12 @@ export function collectDatasetIssues(data: Dataset): DatasetIssue[] {
 				message: "expected exactly one champion and one runner-up",
 			});
 		}
-		if ((placementCounts.get(3) ?? 0) !== 2) {
+		const sharedThird = placementCounts.get(3) === 2 && !placementCounts.has(4);
+		const thirdPlaceMatch = placementCounts.get(3) === 1 && placementCounts.get(4) === 1;
+		if (!sharedThird && !thirdPlaceMatch) {
 			issues.push({
 				path: `majors.${major.id}.placement`,
-				message: "expected exactly two semifinalists (3rd-4th)",
+				message: "expected two semifinalists (shared 3rd-4th or a 3rd-place match)",
 			});
 		}
 		if (placementCounts.size < 4) {

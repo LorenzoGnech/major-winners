@@ -4,8 +4,8 @@ A deterministic Counter-Strike legends draft game. Roll five historical Major te
 fill the AWP, IGL, entry, support, and lurker slots, choose a coach, then attempt a perfect
 9–0 fantasy Major run.
 
-The static dataset covers all 24 completed Valve Majors from DreamHack Winter 2013 through
-IEM Cologne 2026: 511 teams that played, plus two rare pre-Major Legacy cards. Each draft
+The static dataset covers all 25 completed Valve Majors from DreamHack Winter 2013 through
+PGL Singapore 2026: 543 teams that played, plus two rare pre-Major Legacy cards. Each draft
 includes two Major rerolls and two same-event team rerolls.
 
 ## Development
